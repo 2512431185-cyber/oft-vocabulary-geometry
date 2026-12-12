@@ -1,0 +1,17 @@
+{
+  "batch": "同场景切换指令",
+  "method": "全程黑碗放盘",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "Goal0场景（含抽屉、黑碗、盘）",
+  "state": "0",
+  "episodes": 1,
+  "mean_k": 512.0,
+  "mean_k_per_call": 512,
+  "successes": 1,
+  "success_rate": 1.0,
+  "calls": 10,
+  "detail": "官方双向MATH SDPA；切换条件按新指令的黑碗放盘目标判成功",
+  "basis": "先回合内按决策平均，再回合等权",
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

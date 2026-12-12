@@ -1,0 +1,66 @@
+{
+  "status": "COMPLETE",
+  "suite": "spatial",
+  "task_id": 0,
+  "state": 0,
+  "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "initial": {
+    "images": {
+      "external_sha256": "3b2f96bc2e24b4fae3ecdedbc026648bfb22987f941127443954eb23020f3c8e",
+      "wrist_sha256": "d6f7b278b84d1fc0a8a1e8874d6dbf952b4d469da98f65ebc90ffa98d1001bc2"
+    },
+    "sim": "c789afde50ada818af5ea2e9d0ecc067f16d4632faa28bd36c29598db63a95a5",
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+  },
+  "inputs": {
+    "pixels": "901a5edb8a1b3c7b45850391484666893a7ca5b371627e5f2c87eda39b140ab3",
+    "raw": "26f1093299267e5df108d038994d2707909858f2c159777b460a5e89dd282290",
+    "projected": "7ced5b96e6f956175896c21d76d1b13dfb1a98d9c6c0929fad0643242c44a18a",
+    "proprio": "fea7d8f60e1b374094a703c90274594fe7b5a63ec6f9f35cb478d51086b7567b",
+    "task_text": "ccda954ed35f6464ec8adef75f12c452d2f87f0c83aac0d0b27ad60f1c66208d",
+    "task_ids": "c0dbbe6bcf48499820387b9e926bb6a72112e21087eaa5191e89c50f3214abaa"
+  },
+  "provenance": {
+    "checkpoint": "oft-spatial",
+    "model_code": "f40ee7883e16aab1a2d89b6e8f31cc81f6b8055120b1fefe169e05c7031098fa",
+    "checkpoint_config": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6",
+    "native_frontend": "vision_backbone -> projector; proprio_projector and get_input_embeddings from the same checkpoint",
+    "pruner_implementation": "12235c1f3514d386835972c6a321a110f3e89ae7857e6dd1f609fe049189c525",
+    "probe_sha256": "7b6e0ef6f4cb80a479658532a11839c8d83742b6bacb2cbd5ea719f8cc0c9cb1",
+    "metrics_sha256": "c8b1abc73cfd5dcf744eabf5d4f256820da0f959991dc91ffb847742db158e2e"
+  },
+  "anchor_sha256": "eccd780989194ebacb0f7e9d84615edc2b5b45be352fa84d82afd3f761f82dde",
+  "probe_source_sha256": "ea4d8160baed51c080ba94f1bb1d90a567db40046ae8d985b1d6d71bf8a41e29",
+  "inherited_probe_sha256": "7b6e0ef6f4cb80a479658532a11839c8d83742b6bacb2cbd5ea719f8cc0c9cb1",
+  "pool_design_sha256": "006a84b5a1e1a068b7a57bd4b1fe4ef3ec9b2f4e642dd63ad0b80d80960ad758",
+  "manifest_sha256": "089a33001225380262c320a96be376f2cbd072a61af539d3094bc97213352683",
+  "real_group_count": 100,
+  "real_tokens_per_group": 300,
+  "total_unique_ids": 30000,
+  "random_k": {
+    "mean": 148.11,
+    "std_population": 20.025431331184855,
+    "median": 146.0,
+    "min": 107,
+    "max": 207
+  },
+  "real_embedding_norm": {
+    "mean": 1.110269869518963,
+    "min": 0.028696207329630852,
+    "max": 1.5176340341567993
+  },
+  "coordinate_k": 402,
+  "coordinate_minus_random_mean": 253.89,
+  "all100_intersection": 17,
+  "last_group": "B9",
+  "last_single_k": 145,
+  "decoder_calls": 0,
+  "action_head_calls": 0,
+  "policy_actions": 0,
+  "settle_dummy_steps": 10,
+  "score_calls": 101,
+  "input_features_shared_exact": true,
+  "curve_monotone": true,
+  "coordinate_basis": "first300 canonical axes in4096-dimensional embedding space; entries literally0/1; one unmodified native proprio vector retained",
+  "removal_protocol": "start all100; remove fixed permutation one at a time, leaving its final member; no averaging over alternative orders"
+}

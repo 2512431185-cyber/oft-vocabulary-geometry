@@ -1,0 +1,312 @@
+{
+  "status": "PASS",
+  "conditions": 38,
+  "episodes": 1340,
+  "unit": "Within-episode mean, then equal weight episodes; no pooled success claim",
+  "results": [
+    {
+      "id": 10,
+      "episodes": 40,
+      "successes": 4,
+      "success_rate": 0.1,
+      "mean_k": 19.443244387191754,
+      "calls": 1590
+    },
+    {
+      "id": 11,
+      "episodes": 40,
+      "successes": 11,
+      "success_rate": 0.275,
+      "mean_k": 23.40177103233024,
+      "calls": 1483
+    },
+    {
+      "id": 12,
+      "episodes": 40,
+      "successes": 11,
+      "success_rate": 0.275,
+      "mean_k": 26.733516835283638,
+      "calls": 1474
+    },
+    {
+      "id": 13,
+      "episodes": 40,
+      "successes": 14,
+      "success_rate": 0.35,
+      "mean_k": 29.539771402574033,
+      "calls": 1434
+    },
+    {
+      "id": 14,
+      "episodes": 40,
+      "successes": 40,
+      "success_rate": 1.0,
+      "mean_k": 512,
+      "calls": 776
+    },
+    {
+      "id": 15,
+      "episodes": 40,
+      "successes": 37,
+      "success_rate": 0.925,
+      "mean_k": 146.08038410995698,
+      "calls": 837
+    },
+    {
+      "id": 16,
+      "episodes": 40,
+      "successes": 39,
+      "success_rate": 0.975,
+      "mean_k": 132.48729002864712,
+      "calls": 811
+    },
+    {
+      "id": 41,
+      "episodes": 40,
+      "successes": 30,
+      "success_rate": 0.75,
+      "mean_k": 44.96008403361345,
+      "calls": 1049
+    },
+    {
+      "id": 42,
+      "episodes": 40,
+      "successes": 35,
+      "success_rate": 0.875,
+      "mean_k": 59.86985404688191,
+      "calls": 904
+    },
+    {
+      "id": 43,
+      "episodes": 40,
+      "successes": 38,
+      "success_rate": 0.95,
+      "mean_k": 60,
+      "calls": 836
+    },
+    {
+      "id": 44,
+      "episodes": 40,
+      "successes": 38,
+      "success_rate": 0.95,
+      "mean_k": 59.3245572532298,
+      "calls": 840
+    },
+    {
+      "id": 82,
+      "episodes": 40,
+      "successes": 8,
+      "success_rate": 0.2,
+      "mean_k": 21.058035848029107,
+      "calls": 1524
+    },
+    {
+      "id": 83,
+      "episodes": 40,
+      "successes": 13,
+      "success_rate": 0.325,
+      "mean_k": 22.409163720481445,
+      "calls": 1408
+    },
+    {
+      "id": 84,
+      "episodes": 40,
+      "successes": 17,
+      "success_rate": 0.425,
+      "mean_k": 24.730337502169544,
+      "calls": 1346
+    },
+    {
+      "id": 85,
+      "episodes": 40,
+      "successes": 28,
+      "success_rate": 0.7,
+      "mean_k": 29.68651942282457,
+      "calls": 1121
+    },
+    {
+      "id": 86,
+      "episodes": 40,
+      "successes": 33,
+      "success_rate": 0.825,
+      "mean_k": 40.73106307079788,
+      "calls": 998
+    },
+    {
+      "id": 87,
+      "episodes": 40,
+      "successes": 34,
+      "success_rate": 0.85,
+      "mean_k": 43.68321142151499,
+      "calls": 962
+    },
+    {
+      "id": 88,
+      "episodes": 40,
+      "successes": 37,
+      "success_rate": 0.925,
+      "mean_k": 56.230141486697704,
+      "calls": 848
+    },
+    {
+      "id": 89,
+      "episodes": 40,
+      "successes": 38,
+      "success_rate": 0.95,
+      "mean_k": 125.69657214405117,
+      "calls": 826
+    },
+    {
+      "id": 91,
+      "episodes": 40,
+      "successes": 20,
+      "success_rate": 0.5,
+      "mean_k": 24.98375,
+      "calls": 1267
+    },
+    {
+      "id": 92,
+      "episodes": 40,
+      "successes": 29,
+      "success_rate": 0.725,
+      "mean_k": 34.94117647058823,
+      "calls": 1046
+    },
+    {
+      "id": 93,
+      "episodes": 40,
+      "successes": 17,
+      "success_rate": 0.425,
+      "mean_k": 24.9975,
+      "calls": 1347
+    },
+    {
+      "id": 94,
+      "episodes": 40,
+      "successes": 27,
+      "success_rate": 0.675,
+      "mean_k": 34.99722222222222,
+      "calls": 1105
+    },
+    {
+      "id": 95,
+      "episodes": 40,
+      "successes": 17,
+      "success_rate": 0.425,
+      "mean_k": 19.946366459627328,
+      "calls": 1352
+    },
+    {
+      "id": 96,
+      "episodes": 40,
+      "successes": 21,
+      "success_rate": 0.525,
+      "mean_k": 24.92364832535885,
+      "calls": 1237
+    },
+    {
+      "id": 97,
+      "episodes": 40,
+      "successes": 23,
+      "success_rate": 0.575,
+      "mean_k": 29.62724431266238,
+      "calls": 1193
+    },
+    {
+      "id": 98,
+      "episodes": 40,
+      "successes": 27,
+      "success_rate": 0.675,
+      "mean_k": 34.34118731786302,
+      "calls": 1129
+    },
+    {
+      "id": 99,
+      "episodes": 40,
+      "successes": 17,
+      "success_rate": 0.425,
+      "mean_k": 20,
+      "calls": 1335
+    },
+    {
+      "id": 100,
+      "episodes": 40,
+      "successes": 21,
+      "success_rate": 0.525,
+      "mean_k": 24.991666666666667,
+      "calls": 1261
+    },
+    {
+      "id": 101,
+      "episodes": 40,
+      "successes": 26,
+      "success_rate": 0.65,
+      "mean_k": 29.977777777777778,
+      "calls": 1153
+    },
+    {
+      "id": 102,
+      "episodes": 40,
+      "successes": 27,
+      "success_rate": 0.675,
+      "mean_k": 34.96617647058824,
+      "calls": 1106
+    },
+    {
+      "id": 103,
+      "episodes": 40,
+      "successes": 38,
+      "success_rate": 0.95,
+      "mean_k": 93.7143801247061,
+      "calls": 842
+    },
+    {
+      "id": 108,
+      "episodes": 10,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_k": 25,
+      "calls": 650
+    },
+    {
+      "id": 109,
+      "episodes": 10,
+      "successes": 4,
+      "success_rate": 0.4,
+      "mean_k": 55.02272996400151,
+      "calls": 525
+    },
+    {
+      "id": 112,
+      "episodes": 10,
+      "successes": 2,
+      "success_rate": 0.2,
+      "mean_k": 24.995384615384616,
+      "calls": 625
+    },
+    {
+      "id": 113,
+      "episodes": 10,
+      "successes": 7,
+      "success_rate": 0.7,
+      "mean_k": 47.275943173709976,
+      "calls": 404
+    },
+    {
+      "id": 116,
+      "episodes": 10,
+      "successes": 1,
+      "success_rate": 0.1,
+      "mean_k": 25,
+      "calls": 338
+    },
+    {
+      "id": 117,
+      "episodes": 10,
+      "successes": 6,
+      "success_rate": 0.6,
+      "mean_k": 71.26808270676692,
+      "calls": 256
+    }
+  ]
+}

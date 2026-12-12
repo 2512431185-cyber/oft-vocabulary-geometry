@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "reviewer": "mechanism_math",
+  "records": 160,
+  "sources": {
+    "probe.py": "8877c3d2899047a8297da510dba099d8cbd3e1985a861781d21c6563070e6942",
+    "summary.json": "04eab78f82416e1f1868cd9c07036a920f0a246c34d06eb16b250c1466818cb4",
+    "records.json": "5f95589c7c97115916419a135ecc9e9f89fb4d2c6cf209e6d7dd46af296705f3"
+  },
+  "checks": [
+    "final script source SHA",
+    "all row-winner naturalK/selfvotes and stable top20/35",
+    "12 repeats per group",
+    "group means independently recomputed",
+    "paired overlaps/agreement recomputed",
+    "no decoder/action calls declared"
+  ],
+  "consensus": "Model vocabulary common direction and orientation relative to visual space shape nonlinear retrieval-and-vote attractors. Random vocabulary preserves this learned structure; arbitrary random directions are not equivalent.",
+  "boundaries": [
+    "one frozen scene only",
+    "centering plus renormalization is the intervention, not pure subtraction alone",
+    "rotation changes cross-modal orientation while preserving text Gram in exact arithmetic",
+    "no closed-loop centering/rotation success test",
+    "cannot attribute learned geometry specifically to pretraining versus OFT finetuning",
+    "attractor is not raw-visual coverage or established action influence",
+    "zero-padding invariance is ideal arithmetic; BF16 can flip near-tied winners"
+  ]
+}

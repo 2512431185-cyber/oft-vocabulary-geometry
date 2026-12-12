@@ -1,0 +1,140 @@
+[
+  {
+    "path": "methods/hardvote_100_cpu_offload_20261210/design.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_100_cpu_offload_20261210/design.py",
+    "sha256": "3ecf2a4b4d6d23431f5252147a92cb6e655501d7640765195e285480717e20e1",
+    "bytes": 2912
+  },
+  {
+    "path": "methods/hardvote_100_cpu_offload_20261210/prepare.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_100_cpu_offload_20261210/prepare.py",
+    "sha256": "3c12ca2f86041988368d1b0644b86c4dfe440f564aaef21c9509da2f1ad68163",
+    "bytes": 1054
+  },
+  {
+    "path": "methods/hardvote_100_cpu_offload_20261210/table.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_100_cpu_offload_20261210/table.json",
+    "sha256": "56b5e6faeb61bab54bacca3e97f956850113690b2b40fc626f953efbc573a6ad",
+    "bytes": 1447
+  },
+  {
+    "path": "methods/hardvote_100_cpu_offload_20261210/runtime.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_100_cpu_offload_20261210/runtime.py",
+    "sha256": "408bbd6e61cef2516c06244020a13636bc5fe298733cd7757f90def6eb29dff0",
+    "bytes": 1968
+  },
+  {
+    "path": "methods/hardvote_100_cpu_offload_20261210/protocol.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_100_cpu_offload_20261210/protocol.json",
+    "sha256": "ca79cf0224c73814323d2b04b371194fd57c2a6c41517a021fa8a417088cfd06",
+    "bytes": 784
+  },
+  {
+    "path": "methods/hardvote_100_500_k20_k35_cpu_20261210/design.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_100_500_k20_k35_cpu_20261210/design.py",
+    "sha256": "ba4d593129e1cb4d4bbc91dd1254b7d4d2bb6460e2250254b71051f48af1987a",
+    "bytes": 3242
+  },
+  {
+    "path": "methods/hardvote_100_500_k20_k35_cpu_20261210/prepare.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_100_500_k20_k35_cpu_20261210/prepare.py",
+    "sha256": "f86891aa59570145a132ee93f696e60ee551648aa7b7501b521683f29fc0d2d3",
+    "bytes": 1717
+  },
+  {
+    "path": "methods/hardvote_100_500_k20_k35_cpu_20261210/table.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_100_500_k20_k35_cpu_20261210/table.json",
+    "sha256": "2de1ad4e2695dc6df25e0b10c91cd9f2bd3b8da91c4dce06647bd73616e22def",
+    "bytes": 7910
+  },
+  {
+    "path": "methods/hardvote_100_500_k20_k35_cpu_20261210/runtime.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_100_500_k20_k35_cpu_20261210/runtime.py",
+    "sha256": "408bbd6e61cef2516c06244020a13636bc5fe298733cd7757f90def6eb29dff0",
+    "bytes": 1968
+  },
+  {
+    "path": "methods/hardvote_100_500_k20_k35_cpu_20261210/protocol.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_100_500_k20_k35_cpu_20261210/protocol.json",
+    "sha256": "3966c633a697297621d70050885396c64e7baba15e02cb8ffcb7dc921eaab21d",
+    "bytes": 1169
+  },
+  {
+    "path": "methods/hardvote_300_1000_k25_k35_20261210/design.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_300_1000_k25_k35_20261210/design.py",
+    "sha256": "ca0f50b4c65d5a33cfc02b48704e31e4114a44f4b220d8c968a3d64117d3e053",
+    "bytes": 2824
+  },
+  {
+    "path": "methods/hardvote_300_1000_k25_k35_20261210/prepare.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_300_1000_k25_k35_20261210/prepare.py",
+    "sha256": "0c539e8814a32a51f2a3f9dc31a58a5b31ccbf636763c8e9d35f641cc108d3f6",
+    "bytes": 1118
+  },
+  {
+    "path": "methods/hardvote_300_1000_k25_k35_20261210/table.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_300_1000_k25_k35_20261210/table.json",
+    "sha256": "626bf1c5c40e30e5e63f05e62b354c47db0cd54304044c1a3e0e59cea0d4ebe3",
+    "bytes": 16667
+  },
+  {
+    "path": "methods/hardvote_300_1000_k25_k35_20261210/runtime.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_300_1000_k25_k35_20261210/runtime.py",
+    "sha256": "450c42181d578a33489955af6409c1d6cf23b10b87aa454938cbbc3962c23757",
+    "bytes": 1823
+  },
+  {
+    "path": "methods/intersection_relax_k60_20261204/selection.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/intersection_relax_k60_20261204/selection.py",
+    "sha256": "576c056728327448bfe16df45ee5db137ed008d9831209d008f71d97199e458a",
+    "bytes": 1452
+  },
+  {
+    "path": "methods/intersection_relax_k60_20261204/plan.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/intersection_relax_k60_20261204/plan.json",
+    "sha256": "a4719c63b767b4f6393c45078636ffe4dfb82dbbb3b601701de073d02d8781d5",
+    "bytes": 1642
+  },
+  {
+    "path": "methods/intersection_relax_k60_nopad_20261204/selection.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/intersection_relax_k60_nopad_20261204/selection.py",
+    "sha256": "bd54c9db780710d2f8737242f7e34d56a8f8528ee5e4766169086f0e37629c25",
+    "bytes": 1472
+  },
+  {
+    "path": "methods/intersection_relax_k60_nopad_20261204/plan.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/intersection_relax_k60_nopad_20261204/plan.json",
+    "sha256": "8c4ee161e561c0e2891ee4958f3000a3878687a1d0187169fd80e549657a1928",
+    "bytes": 1696
+  },
+  {
+    "path": "methods/hardvote_k45_k60_20261203/download/table.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_k45_k60_20261203/download/table.json",
+    "sha256": "0ba93bf0f90bd45232653f9c4ff5eba6fe5e614b2c0ab9a42130d8ec92d9ddc5",
+    "bytes": 25547
+  },
+  {
+    "path": "methods/hardvote_k45_k60_20261203/design.py",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/hardvote_k45_k60_20261203/design.py",
+    "sha256": "f322d96b828296e3942fdb0e8b2fa25008c9decfa8e27ce75e3da9900aaae0af",
+    "bytes": 2690
+  },
+  {
+    "path": "methods/consensus_sweep_probe_20261209/plan.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/consensus_sweep_probe_20261209/plan.json",
+    "sha256": "da658f17dba8b88eb67091ae8133b482d50057eb9133264b8d369c7891cfcc30",
+    "bytes": 2481
+  },
+  {
+    "path": "methods/intersection100_orthogonal300_20261204/download/groups_manifest.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/intersection100_orthogonal300_20261204/download/groups_manifest.json",
+    "sha256": "089a33001225380262c320a96be376f2cbd072a61af539d3094bc97213352683",
+    "bytes": 383467
+  },
+  {
+    "path": "methods/four_methods_three_tasks_10runs_20261211/tables.json",
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/four_methods_three_tasks_10runs_20261211/tables.json",
+    "sha256": "7a13c9bfea4b196c1d4e33e7496d59f1b1e49ebcbcfbd0851d325214cbf141fd",
+    "bytes": 20432
+  }
+]

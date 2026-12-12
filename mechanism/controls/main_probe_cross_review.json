@@ -1,0 +1,29 @@
+{
+  "status": "PASS_WITH_INTERPRETATION_LIMITS",
+  "scope": "Read main_probe/probe.py, checked its SHA against summary, inspected160 records and key paired groups; no extra experiment launched.",
+  "script_sha256": "8877c3d2899047a8297da510dba099d8cbd3e1985a861781d21c6563070e6942",
+  "consensus_supported": "On this fixed native-OFT frame, pretrained dictionary geometry and its orientation relative to visual features substantially determine the selector's many-to-one assignment. More arbitrary dimensions alone are not an adequate explanation.",
+  "evidence": {
+    "real300_k": 158.16666666666666,
+    "centered_k": 485.0833333333333,
+    "centered_noP_k": 486.5,
+    "rotated_k": 352.5833333333333,
+    "rotated_noP_k": 353.1666666666667,
+    "gaussian_k": 490.5,
+    "real_noP_k": 162.41666666666666,
+    "real_vs_noP_top20_overlap": 18.833333333333332,
+    "original_vs_removed_zero_placeholders_top20_overlap": 20,
+    "original_vs_removed_zero_placeholders_row_agreement": 0.984375
+  },
+  "interpretation_limits": [
+    "These interventions directly alter selector geometry, not closed-loop success. They establish causes of changed vote assignment, not causes of improved task performance.",
+    "Mean subtraction followed by per-token RMS is a compound direction intervention; it changes more than a scalar mean magnitude and should not be described as isolating a single causal parameter.",
+    "Signed coordinate permutation preserves ideal text Gram and norms but rotates text relative to both fixed vision and P. The noP companion confirms that the large effect is not explained only by relative P orientation.",
+    "Near-all-self-vote Gaussian and centered conditions have many equal small vote counts. Their top20 low overlap can partly reflect stable index tie breaks; naturalK and self-vote changes are stronger primary readouts.",
+    "Native BF16 is not exact algebra: deleting zero placeholders leaves ideal argmax invariant, yet8 of512 archived row winners differ numerically here while top20 remains identical. Do not call numeric winner invariance exact.",
+    "Random non-task-specific vocabulary does not imply absence of pretrained semantic structure.",
+    "Our independent coverage control says raw-visual cosine representation is not an adequate success mechanism. A task-relevant bias remains plausible, not proven.",
+    "The historical strong matched-random closed-loop comparison uses H:1000 distinct support with10000 nonuniform repetitions, not the new100/500 distinct tables. Report the regimes separately."
+  ],
+  "recommended_final_sentence": "We have identified how a structured dictionary creates reproducible visual selection bias, and historical controlled rollouts show that such bias can beat random masks under tight budgets. Which action-relevant information mediates that advantage is still a hypothesis requiring matched-frame action interventions or closed-loop ablations."
+}

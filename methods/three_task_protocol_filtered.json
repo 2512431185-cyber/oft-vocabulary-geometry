@@ -1,0 +1,45 @@
+{
+  "experiment": "Four native OFT methods, three tasks, ten paired episodes each",
+  "tasks": {
+    "10": [
+      4,
+      6
+    ],
+    "object": [
+      8
+    ]
+  },
+  "repeats": 10,
+  "states": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "seed": 7,
+  "initial_state_arrangement": "USER_CONFIRMED_STATES_0_TO_9_PAIRED",
+  "decision_stride": 8,
+  "limits": {
+    "10": 520,
+    "object": 280
+  },
+  "precision": "Native BF16; official32 bidirectional SDPA; MATH for9 DCT3 xyz VJP",
+  "voting_method": "Native OFT projected vision + native one proprio vector + fixed token embeddings; original task prompt and state for actual actions",
+  "top25": "positive hard votes only; no padding; stable visual index ties",
+  "intersection": "B79 B6 B74 B92 B9 strict intersection of positive-vote natural sets; no cap/no fill; K0 valid",
+  "methods": [
+    "vote100_top25",
+    "intersection5"
+  ],
+  "derivation": {
+    "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/four_methods_three_tasks_10runs_20261211/plan.json",
+    "sha256": "82f5113cefa61387b0b3d425d7b187fd540443244a2f73ea20a7059bde67810b",
+    "filtered": true
+  }
+}

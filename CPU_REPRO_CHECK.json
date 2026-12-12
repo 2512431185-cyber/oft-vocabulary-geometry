@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "python": "3.12",
+  "checks": [
+    {
+      "script": "audit_episodes.py",
+      "status": 0,
+      "stdout": "{\"status\": \"PASS\", \"conditions\": 38, \"episodes\": 1340}"
+    },
+    {
+      "script": "audit_mechanism.py",
+      "status": 0,
+      "stdout": "{\r\n  \"status\": \"PASS\",\r\n  \"level\": \"reaggregation of saved winners and independent CPU geometric coverage recomputation\",\r\n  \"frame_count\": 1,\r\n  \"policy_runs\": 0,\r\n  \"checked_records\": 160,\r\n  \"votes_per_record\": 512,\r\n  \"no_proprio_top20_overlap\": {\r\n    \"values\": [\r\n      19,\r\n      19,\r\n      19,\r\n      18,\r\n      19,\r\n      19,\r\n      19,\r\n      19,\r\n      18,\r\n      19,\r\n      19,\r\n      19\r\n    ],\r\n    \"mean\": 18.833333333333332\r\n  },\r\n  \"coverage\": {\r\n    \"20\": {\r\n      \"n_tables\": 100,\r\n      \"random_masks_per_table\": 20,\r\n      \"selected_mean\": 0.5856075808613518,\r\n      \"camera_matched_random_mean\": 0.654708148943802\r\n    },\r\n    \"35\": {\r\n      \"n_tables\": 100,\r\n      \"random_masks_per_table\": 20,\r\n      \"selected_mean\": 0.6594501973312719,\r\n      \"camera_matched_random_mean\": 0.7267943156703298\r\n    },\r\n    \"natural\": {\r\n      \"n_tables\": 100,\r\n      \"random_masks_per_table\": 20,\r\n      \"selected_mean\": 0.8280426756601155,\r\n      \"camera_matched_random_mean\": 0.8791459008343315\r\n    }\r\n  },\r\n  \"not_reexecuted\": \"BF16 model-embedding interventions; saved row winners verified, no GPU policy run\"\r\n}"
+    },
+    {
+      "script": "summarize.py",
+      "status": 0,
+      "stdout": "{\"validated_condition_records\": 72, \"selected_conditions\": 35, \"aggregation_source\": \"condition_summary\", \"pooled_result\": null}"
+    },
+    {
+      "script": "gen_fig_vocabulary.py",
+      "status": 0,
+      "stdout": "Saved fig_vocabulary.pdf and 300-DPI PNG preview"
+    },
+    {
+      "script": "gen_fig_intersection.py",
+      "status": 0,
+      "stdout": "Saved fig_intersection.pdf and 300-DPI PNG preview"
+    },
+    {
+      "script": "gen_fig_geometry.py",
+      "status": 0,
+      "stdout": "Saved fig_geometry.pdf and 300-DPI PNG preview\r\nValidated 48 geometry records against row winners and both supplied summaries"
+    },
+    {
+      "script": "gen_fig_initialstates.py",
+      "status": 0,
+      "stdout": "Saved fig_initialstates.pdf and 300-DPI PNG preview"
+    }
+  ],
+  "scope": "Saved-evidence recomputation and figures; no policy run"
+}

@@ -1,0 +1,1102 @@
+[
+  {
+    "table": "B1",
+    "actual_k": 133,
+    "camera_counts": [
+      70,
+      63
+    ],
+    "selected_mean_max_cosine": 0.8196359690679672,
+    "random_mean_max_cosine": 0.8704639581171794,
+    "difference": -0.05082798904921215
+  },
+  {
+    "table": "B2",
+    "actual_k": 136,
+    "camera_counts": [
+      72,
+      64
+    ],
+    "selected_mean_max_cosine": 0.8344247602891153,
+    "random_mean_max_cosine": 0.8730856362011199,
+    "difference": -0.03866087591200462
+  },
+  {
+    "table": "B3",
+    "actual_k": 146,
+    "camera_counts": [
+      78,
+      68
+    ],
+    "selected_mean_max_cosine": 0.8395906063318187,
+    "random_mean_max_cosine": 0.8797224935643264,
+    "difference": -0.04013188723250771
+  },
+  {
+    "table": "B4",
+    "actual_k": 145,
+    "camera_counts": [
+      87,
+      58
+    ],
+    "selected_mean_max_cosine": 0.8168469545001575,
+    "random_mean_max_cosine": 0.8782655473638883,
+    "difference": -0.06141859286373075
+  },
+  {
+    "table": "B5",
+    "actual_k": 159,
+    "camera_counts": [
+      90,
+      69
+    ],
+    "selected_mean_max_cosine": 0.8547335314902202,
+    "random_mean_max_cosine": 0.8868936173854296,
+    "difference": -0.032160085895209356
+  },
+  {
+    "table": "B6",
+    "actual_k": 153,
+    "camera_counts": [
+      82,
+      71
+    ],
+    "selected_mean_max_cosine": 0.8231712692888635,
+    "random_mean_max_cosine": 0.8839830586678833,
+    "difference": -0.060811789379019765
+  },
+  {
+    "table": "B7",
+    "actual_k": 172,
+    "camera_counts": [
+      87,
+      85
+    ],
+    "selected_mean_max_cosine": 0.8724520934282473,
+    "random_mean_max_cosine": 0.8954938344803812,
+    "difference": -0.02304174105213397
+  },
+  {
+    "table": "B8",
+    "actual_k": 161,
+    "camera_counts": [
+      93,
+      68
+    ],
+    "selected_mean_max_cosine": 0.8462365925452671,
+    "random_mean_max_cosine": 0.8864536556242953,
+    "difference": -0.04021706307902828
+  },
+  {
+    "table": "B9",
+    "actual_k": 145,
+    "camera_counts": [
+      76,
+      69
+    ],
+    "selected_mean_max_cosine": 0.8395835893422386,
+    "random_mean_max_cosine": 0.8790330980004575,
+    "difference": -0.039449508658218835
+  },
+  {
+    "table": "B10",
+    "actual_k": 126,
+    "camera_counts": [
+      73,
+      53
+    ],
+    "selected_mean_max_cosine": 0.8343831934490495,
+    "random_mean_max_cosine": 0.863556067675337,
+    "difference": -0.02917287422628745
+  },
+  {
+    "table": "B11",
+    "actual_k": 184,
+    "camera_counts": [
+      106,
+      78
+    ],
+    "selected_mean_max_cosine": 0.880903572554036,
+    "random_mean_max_cosine": 0.9006416203643827,
+    "difference": -0.019738047810346715
+  },
+  {
+    "table": "B12",
+    "actual_k": 207,
+    "camera_counts": [
+      123,
+      84
+    ],
+    "selected_mean_max_cosine": 0.9004160413106184,
+    "random_mean_max_cosine": 0.9102253787951039,
+    "difference": -0.009809337484485536
+  },
+  {
+    "table": "B13",
+    "actual_k": 163,
+    "camera_counts": [
+      98,
+      65
+    ],
+    "selected_mean_max_cosine": 0.8569043051418377,
+    "random_mean_max_cosine": 0.8885545325203965,
+    "difference": -0.031650227378558826
+  },
+  {
+    "table": "B14",
+    "actual_k": 147,
+    "camera_counts": [
+      86,
+      61
+    ],
+    "selected_mean_max_cosine": 0.800913913333688,
+    "random_mean_max_cosine": 0.8781199144450962,
+    "difference": -0.07720600111140818
+  },
+  {
+    "table": "B15",
+    "actual_k": 145,
+    "camera_counts": [
+      89,
+      56
+    ],
+    "selected_mean_max_cosine": 0.8280035031393871,
+    "random_mean_max_cosine": 0.8762736321596225,
+    "difference": -0.04827012902023542
+  },
+  {
+    "table": "B16",
+    "actual_k": 152,
+    "camera_counts": [
+      87,
+      65
+    ],
+    "selected_mean_max_cosine": 0.8332113027002354,
+    "random_mean_max_cosine": 0.881128498322371,
+    "difference": -0.04791719562213559
+  },
+  {
+    "table": "B17",
+    "actual_k": 151,
+    "camera_counts": [
+      85,
+      66
+    ],
+    "selected_mean_max_cosine": 0.8340535456523932,
+    "random_mean_max_cosine": 0.8806421486853939,
+    "difference": -0.04658860303300072
+  },
+  {
+    "table": "B18",
+    "actual_k": 168,
+    "camera_counts": [
+      83,
+      85
+    ],
+    "selected_mean_max_cosine": 0.8573953481603889,
+    "random_mean_max_cosine": 0.894463848828891,
+    "difference": -0.03706850066850209
+  },
+  {
+    "table": "B19",
+    "actual_k": 163,
+    "camera_counts": [
+      88,
+      75
+    ],
+    "selected_mean_max_cosine": 0.8458336735920562,
+    "random_mean_max_cosine": 0.8890598703192127,
+    "difference": -0.04322619672715655
+  },
+  {
+    "table": "B20",
+    "actual_k": 147,
+    "camera_counts": [
+      85,
+      62
+    ],
+    "selected_mean_max_cosine": 0.796207847841484,
+    "random_mean_max_cosine": 0.879226566537198,
+    "difference": -0.08301871869571398
+  },
+  {
+    "table": "B21",
+    "actual_k": 141,
+    "camera_counts": [
+      79,
+      62
+    ],
+    "selected_mean_max_cosine": 0.8098199527358134,
+    "random_mean_max_cosine": 0.8743482662286228,
+    "difference": -0.06452831349280941
+  },
+  {
+    "table": "B22",
+    "actual_k": 173,
+    "camera_counts": [
+      92,
+      81
+    ],
+    "selected_mean_max_cosine": 0.8725648710331955,
+    "random_mean_max_cosine": 0.8941611444123746,
+    "difference": -0.02159627337917913
+  },
+  {
+    "table": "B23",
+    "actual_k": 173,
+    "camera_counts": [
+      100,
+      73
+    ],
+    "selected_mean_max_cosine": 0.8694647021216226,
+    "random_mean_max_cosine": 0.8948664299855098,
+    "difference": -0.02540172786388717
+  },
+  {
+    "table": "B24",
+    "actual_k": 146,
+    "camera_counts": [
+      74,
+      72
+    ],
+    "selected_mean_max_cosine": 0.8144141612337286,
+    "random_mean_max_cosine": 0.8780952778046668,
+    "difference": -0.06368111657093822
+  },
+  {
+    "table": "B25",
+    "actual_k": 160,
+    "camera_counts": [
+      90,
+      70
+    ],
+    "selected_mean_max_cosine": 0.8565605224904965,
+    "random_mean_max_cosine": 0.8863653978415389,
+    "difference": -0.02980487535104237
+  },
+  {
+    "table": "B26",
+    "actual_k": 129,
+    "camera_counts": [
+      72,
+      57
+    ],
+    "selected_mean_max_cosine": 0.790212084703356,
+    "random_mean_max_cosine": 0.8639429287507421,
+    "difference": -0.07373084404738606
+  },
+  {
+    "table": "B27",
+    "actual_k": 123,
+    "camera_counts": [
+      60,
+      63
+    ],
+    "selected_mean_max_cosine": 0.7639977238615476,
+    "random_mean_max_cosine": 0.8638995138732979,
+    "difference": -0.09990179001175026
+  },
+  {
+    "table": "B28",
+    "actual_k": 169,
+    "camera_counts": [
+      86,
+      83
+    ],
+    "selected_mean_max_cosine": 0.8538164009241266,
+    "random_mean_max_cosine": 0.8920777176033349,
+    "difference": -0.03826131667920829
+  },
+  {
+    "table": "B29",
+    "actual_k": 132,
+    "camera_counts": [
+      59,
+      73
+    ],
+    "selected_mean_max_cosine": 0.7894592502896087,
+    "random_mean_max_cosine": 0.870335190860823,
+    "difference": -0.08087594057121428
+  },
+  {
+    "table": "B30",
+    "actual_k": 136,
+    "camera_counts": [
+      80,
+      56
+    ],
+    "selected_mean_max_cosine": 0.8277624635526006,
+    "random_mean_max_cosine": 0.8700950004049129,
+    "difference": -0.04233253685231231
+  },
+  {
+    "table": "B31",
+    "actual_k": 180,
+    "camera_counts": [
+      102,
+      78
+    ],
+    "selected_mean_max_cosine": 0.8760019731296529,
+    "random_mean_max_cosine": 0.8976856907335702,
+    "difference": -0.021683717603917296
+  },
+  {
+    "table": "B32",
+    "actual_k": 138,
+    "camera_counts": [
+      74,
+      64
+    ],
+    "selected_mean_max_cosine": 0.8300450227803741,
+    "random_mean_max_cosine": 0.8747161438757278,
+    "difference": -0.04467112109535376
+  },
+  {
+    "table": "B33",
+    "actual_k": 127,
+    "camera_counts": [
+      64,
+      63
+    ],
+    "selected_mean_max_cosine": 0.7903215647049718,
+    "random_mean_max_cosine": 0.8677215050787869,
+    "difference": -0.07739994037381503
+  },
+  {
+    "table": "B34",
+    "actual_k": 180,
+    "camera_counts": [
+      98,
+      82
+    ],
+    "selected_mean_max_cosine": 0.8720023052660253,
+    "random_mean_max_cosine": 0.8982548493496235,
+    "difference": -0.026252544083598228
+  },
+  {
+    "table": "B35",
+    "actual_k": 137,
+    "camera_counts": [
+      77,
+      60
+    ],
+    "selected_mean_max_cosine": 0.8165197433229557,
+    "random_mean_max_cosine": 0.8722604682886617,
+    "difference": -0.05574072496570592
+  },
+  {
+    "table": "B36",
+    "actual_k": 157,
+    "camera_counts": [
+      86,
+      71
+    ],
+    "selected_mean_max_cosine": 0.8566683405394233,
+    "random_mean_max_cosine": 0.887097523171947,
+    "difference": -0.0304291826325237
+  },
+  {
+    "table": "B37",
+    "actual_k": 122,
+    "camera_counts": [
+      64,
+      58
+    ],
+    "selected_mean_max_cosine": 0.7855760557866613,
+    "random_mean_max_cosine": 0.8615749913012684,
+    "difference": -0.07599893551460701
+  },
+  {
+    "table": "B38",
+    "actual_k": 122,
+    "camera_counts": [
+      65,
+      57
+    ],
+    "selected_mean_max_cosine": 0.7331648474281449,
+    "random_mean_max_cosine": 0.8619398870382595,
+    "difference": -0.1287750396101146
+  },
+  {
+    "table": "B39",
+    "actual_k": 124,
+    "camera_counts": [
+      59,
+      65
+    ],
+    "selected_mean_max_cosine": 0.7840499423895118,
+    "random_mean_max_cosine": 0.8658833070861862,
+    "difference": -0.08183336469667446
+  },
+  {
+    "table": "B40",
+    "actual_k": 151,
+    "camera_counts": [
+      82,
+      69
+    ],
+    "selected_mean_max_cosine": 0.8447006686668536,
+    "random_mean_max_cosine": 0.8809346894988279,
+    "difference": -0.036234020831974356
+  },
+  {
+    "table": "B41",
+    "actual_k": 153,
+    "camera_counts": [
+      73,
+      80
+    ],
+    "selected_mean_max_cosine": 0.8566805747262805,
+    "random_mean_max_cosine": 0.8842930853768916,
+    "difference": -0.0276125106506111
+  },
+  {
+    "table": "B42",
+    "actual_k": 162,
+    "camera_counts": [
+      90,
+      72
+    ],
+    "selected_mean_max_cosine": 0.8439885720584395,
+    "random_mean_max_cosine": 0.8894043462884561,
+    "difference": -0.04541577423001664
+  },
+  {
+    "table": "B43",
+    "actual_k": 148,
+    "camera_counts": [
+      89,
+      59
+    ],
+    "selected_mean_max_cosine": 0.8315581417813853,
+    "random_mean_max_cosine": 0.8760752273562998,
+    "difference": -0.04451708557491452
+  },
+  {
+    "table": "B44",
+    "actual_k": 144,
+    "camera_counts": [
+      73,
+      71
+    ],
+    "selected_mean_max_cosine": 0.8302214054699658,
+    "random_mean_max_cosine": 0.8789462461290137,
+    "difference": -0.04872484065904792
+  },
+  {
+    "table": "B45",
+    "actual_k": 150,
+    "camera_counts": [
+      80,
+      70
+    ],
+    "selected_mean_max_cosine": 0.8418307782125014,
+    "random_mean_max_cosine": 0.8817961800102904,
+    "difference": -0.03996540179778896
+  },
+  {
+    "table": "B46",
+    "actual_k": 107,
+    "camera_counts": [
+      50,
+      57
+    ],
+    "selected_mean_max_cosine": 0.7364563384890229,
+    "random_mean_max_cosine": 0.8481866234516808,
+    "difference": -0.11173028496265791
+  },
+  {
+    "table": "B47",
+    "actual_k": 127,
+    "camera_counts": [
+      74,
+      53
+    ],
+    "selected_mean_max_cosine": 0.7943133903744086,
+    "random_mean_max_cosine": 0.8621413146025164,
+    "difference": -0.0678279242281078
+  },
+  {
+    "table": "B48",
+    "actual_k": 146,
+    "camera_counts": [
+      85,
+      61
+    ],
+    "selected_mean_max_cosine": 0.8098598493347379,
+    "random_mean_max_cosine": 0.876116373853527,
+    "difference": -0.06625652451878916
+  },
+  {
+    "table": "B49",
+    "actual_k": 128,
+    "camera_counts": [
+      65,
+      63
+    ],
+    "selected_mean_max_cosine": 0.7838034018952031,
+    "random_mean_max_cosine": 0.8662865672985273,
+    "difference": -0.08248316540332412
+  },
+  {
+    "table": "B50",
+    "actual_k": 161,
+    "camera_counts": [
+      92,
+      69
+    ],
+    "selected_mean_max_cosine": 0.8602134040363791,
+    "random_mean_max_cosine": 0.8866006893892113,
+    "difference": -0.02638728535283219
+  },
+  {
+    "table": "B51",
+    "actual_k": 140,
+    "camera_counts": [
+      91,
+      49
+    ],
+    "selected_mean_max_cosine": 0.8148726369217736,
+    "random_mean_max_cosine": 0.8690693777788747,
+    "difference": -0.05419674085710113
+  },
+  {
+    "table": "B52",
+    "actual_k": 138,
+    "camera_counts": [
+      80,
+      58
+    ],
+    "selected_mean_max_cosine": 0.7891113637396281,
+    "random_mean_max_cosine": 0.8718575090595397,
+    "difference": -0.08274614531991165
+  },
+  {
+    "table": "B53",
+    "actual_k": 139,
+    "camera_counts": [
+      79,
+      60
+    ],
+    "selected_mean_max_cosine": 0.8187073471802877,
+    "random_mean_max_cosine": 0.8729823527569665,
+    "difference": -0.05427500557667875
+  },
+  {
+    "table": "B54",
+    "actual_k": 143,
+    "camera_counts": [
+      79,
+      64
+    ],
+    "selected_mean_max_cosine": 0.8087477030608452,
+    "random_mean_max_cosine": 0.8779747492295445,
+    "difference": -0.06922704616869935
+  },
+  {
+    "table": "B55",
+    "actual_k": 130,
+    "camera_counts": [
+      74,
+      56
+    ],
+    "selected_mean_max_cosine": 0.8043148700132565,
+    "random_mean_max_cosine": 0.8671523323674961,
+    "difference": -0.06283746235423959
+  },
+  {
+    "table": "B56",
+    "actual_k": 119,
+    "camera_counts": [
+      59,
+      60
+    ],
+    "selected_mean_max_cosine": 0.7910481412775148,
+    "random_mean_max_cosine": 0.8605290233718863,
+    "difference": -0.06948088209437153
+  },
+  {
+    "table": "B57",
+    "actual_k": 143,
+    "camera_counts": [
+      84,
+      59
+    ],
+    "selected_mean_max_cosine": 0.8347816999427262,
+    "random_mean_max_cosine": 0.8773197395674949,
+    "difference": -0.04253803962476865
+  },
+  {
+    "table": "B58",
+    "actual_k": 130,
+    "camera_counts": [
+      68,
+      62
+    ],
+    "selected_mean_max_cosine": 0.8162461316663864,
+    "random_mean_max_cosine": 0.8693309275931375,
+    "difference": -0.05308479592675108
+  },
+  {
+    "table": "B59",
+    "actual_k": 137,
+    "camera_counts": [
+      70,
+      67
+    ],
+    "selected_mean_max_cosine": 0.8305769288359013,
+    "random_mean_max_cosine": 0.8747354294497642,
+    "difference": -0.04415850061386295
+  },
+  {
+    "table": "B60",
+    "actual_k": 179,
+    "camera_counts": [
+      104,
+      75
+    ],
+    "selected_mean_max_cosine": 0.8692177104055363,
+    "random_mean_max_cosine": 0.8961476806293796,
+    "difference": -0.026929970223843247
+  },
+  {
+    "table": "B61",
+    "actual_k": 146,
+    "camera_counts": [
+      80,
+      66
+    ],
+    "selected_mean_max_cosine": 0.8343639547189947,
+    "random_mean_max_cosine": 0.8787633801222725,
+    "difference": -0.04439942540327779
+  },
+  {
+    "table": "B62",
+    "actual_k": 158,
+    "camera_counts": [
+      92,
+      66
+    ],
+    "selected_mean_max_cosine": 0.8460217911101906,
+    "random_mean_max_cosine": 0.8854244634729571,
+    "difference": -0.03940267236276651
+  },
+  {
+    "table": "B63",
+    "actual_k": 145,
+    "camera_counts": [
+      77,
+      68
+    ],
+    "selected_mean_max_cosine": 0.8458969034963723,
+    "random_mean_max_cosine": 0.8804809304718855,
+    "difference": -0.034584026975513216
+  },
+  {
+    "table": "B64",
+    "actual_k": 153,
+    "camera_counts": [
+      91,
+      62
+    ],
+    "selected_mean_max_cosine": 0.8078449769196095,
+    "random_mean_max_cosine": 0.8821366491373513,
+    "difference": -0.0742916722177418
+  },
+  {
+    "table": "B65",
+    "actual_k": 137,
+    "camera_counts": [
+      69,
+      68
+    ],
+    "selected_mean_max_cosine": 0.8109456861599675,
+    "random_mean_max_cosine": 0.8746894998520967,
+    "difference": -0.06374381369212911
+  },
+  {
+    "table": "B66",
+    "actual_k": 129,
+    "camera_counts": [
+      74,
+      55
+    ],
+    "selected_mean_max_cosine": 0.8093485174140372,
+    "random_mean_max_cosine": 0.8654243748246115,
+    "difference": -0.056075857410574304
+  },
+  {
+    "table": "B67",
+    "actual_k": 154,
+    "camera_counts": [
+      79,
+      75
+    ],
+    "selected_mean_max_cosine": 0.8204462232906327,
+    "random_mean_max_cosine": 0.8834840208836212,
+    "difference": -0.06303779759298855
+  },
+  {
+    "table": "B68",
+    "actual_k": 149,
+    "camera_counts": [
+      84,
+      65
+    ],
+    "selected_mean_max_cosine": 0.8329819067384248,
+    "random_mean_max_cosine": 0.8808329411015492,
+    "difference": -0.047851034363124434
+  },
+  {
+    "table": "B69",
+    "actual_k": 158,
+    "camera_counts": [
+      82,
+      76
+    ],
+    "selected_mean_max_cosine": 0.8247674809156503,
+    "random_mean_max_cosine": 0.8879805240665102,
+    "difference": -0.06321304315085985
+  },
+  {
+    "table": "B70",
+    "actual_k": 142,
+    "camera_counts": [
+      73,
+      69
+    ],
+    "selected_mean_max_cosine": 0.8125073648076695,
+    "random_mean_max_cosine": 0.87802269060836,
+    "difference": -0.06551532580069053
+  },
+  {
+    "table": "B71",
+    "actual_k": 180,
+    "camera_counts": [
+      103,
+      77
+    ],
+    "selected_mean_max_cosine": 0.8760180252129526,
+    "random_mean_max_cosine": 0.8977269505752641,
+    "difference": -0.021708925362311504
+  },
+  {
+    "table": "B72",
+    "actual_k": 120,
+    "camera_counts": [
+      74,
+      46
+    ],
+    "selected_mean_max_cosine": 0.7827076205436622,
+    "random_mean_max_cosine": 0.8566425871858374,
+    "difference": -0.07393496664217525
+  },
+  {
+    "table": "B73",
+    "actual_k": 136,
+    "camera_counts": [
+      84,
+      52
+    ],
+    "selected_mean_max_cosine": 0.808302825426804,
+    "random_mean_max_cosine": 0.8670278826676879,
+    "difference": -0.05872505724088395
+  },
+  {
+    "table": "B74",
+    "actual_k": 157,
+    "camera_counts": [
+      90,
+      67
+    ],
+    "selected_mean_max_cosine": 0.8563575471281784,
+    "random_mean_max_cosine": 0.8850740679434365,
+    "difference": -0.028716520815258106
+  },
+  {
+    "table": "B75",
+    "actual_k": 159,
+    "camera_counts": [
+      96,
+      63
+    ],
+    "selected_mean_max_cosine": 0.8482726626696059,
+    "random_mean_max_cosine": 0.8849976462529912,
+    "difference": -0.03672498358338527
+  },
+  {
+    "table": "B76",
+    "actual_k": 110,
+    "camera_counts": [
+      56,
+      54
+    ],
+    "selected_mean_max_cosine": 0.7494493946142362,
+    "random_mean_max_cosine": 0.8536410741651828,
+    "difference": -0.10419167955094655
+  },
+  {
+    "table": "B77",
+    "actual_k": 189,
+    "camera_counts": [
+      106,
+      83
+    ],
+    "selected_mean_max_cosine": 0.8931846026922664,
+    "random_mean_max_cosine": 0.9026167523525268,
+    "difference": -0.009432149660260403
+  },
+  {
+    "table": "B78",
+    "actual_k": 117,
+    "camera_counts": [
+      57,
+      60
+    ],
+    "selected_mean_max_cosine": 0.7952869074719175,
+    "random_mean_max_cosine": 0.8603167002943651,
+    "difference": -0.06502979282244759
+  },
+  {
+    "table": "B79",
+    "actual_k": 183,
+    "camera_counts": [
+      82,
+      101
+    ],
+    "selected_mean_max_cosine": 0.8659971980337018,
+    "random_mean_max_cosine": 0.9025175972484156,
+    "difference": -0.03652039921471384
+  },
+  {
+    "table": "B80",
+    "actual_k": 138,
+    "camera_counts": [
+      76,
+      62
+    ],
+    "selected_mean_max_cosine": 0.8293955788168168,
+    "random_mean_max_cosine": 0.8737484634523446,
+    "difference": -0.04435288463552778
+  },
+  {
+    "table": "B81",
+    "actual_k": 144,
+    "camera_counts": [
+      85,
+      59
+    ],
+    "selected_mean_max_cosine": 0.8357138966552294,
+    "random_mean_max_cosine": 0.8771573118572636,
+    "difference": -0.041443415202034206
+  },
+  {
+    "table": "B82",
+    "actual_k": 172,
+    "camera_counts": [
+      100,
+      72
+    ],
+    "selected_mean_max_cosine": 0.8663606958725021,
+    "random_mean_max_cosine": 0.8940616037485094,
+    "difference": -0.02770090787600732
+  },
+  {
+    "table": "B83",
+    "actual_k": 142,
+    "camera_counts": [
+      71,
+      71
+    ],
+    "selected_mean_max_cosine": 0.8312232434184784,
+    "random_mean_max_cosine": 0.8769418935118303,
+    "difference": -0.045718650093351854
+  },
+  {
+    "table": "B84",
+    "actual_k": 114,
+    "camera_counts": [
+      57,
+      57
+    ],
+    "selected_mean_max_cosine": 0.7815635954656185,
+    "random_mean_max_cosine": 0.8564744901969481,
+    "difference": -0.07491089473132961
+  },
+  {
+    "table": "B85",
+    "actual_k": 117,
+    "camera_counts": [
+      55,
+      62
+    ],
+    "selected_mean_max_cosine": 0.7830108556457755,
+    "random_mean_max_cosine": 0.859105996014031,
+    "difference": -0.07609514036825549
+  },
+  {
+    "table": "B86",
+    "actual_k": 130,
+    "camera_counts": [
+      64,
+      66
+    ],
+    "selected_mean_max_cosine": 0.7625199523597661,
+    "random_mean_max_cosine": 0.8693009655267611,
+    "difference": -0.10678101316699495
+  },
+  {
+    "table": "B87",
+    "actual_k": 160,
+    "camera_counts": [
+      91,
+      69
+    ],
+    "selected_mean_max_cosine": 0.8619109943673959,
+    "random_mean_max_cosine": 0.8870848975767196,
+    "difference": -0.025173903209323667
+  },
+  {
+    "table": "B88",
+    "actual_k": 151,
+    "camera_counts": [
+      91,
+      60
+    ],
+    "selected_mean_max_cosine": 0.8298065431558801,
+    "random_mean_max_cosine": 0.8802045811910905,
+    "difference": -0.05039803803521037
+  },
+  {
+    "table": "B89",
+    "actual_k": 166,
+    "camera_counts": [
+      91,
+      75
+    ],
+    "selected_mean_max_cosine": 0.8610174314986778,
+    "random_mean_max_cosine": 0.8908330941585694,
+    "difference": -0.02981566265989155
+  },
+  {
+    "table": "B90",
+    "actual_k": 132,
+    "camera_counts": [
+      70,
+      62
+    ],
+    "selected_mean_max_cosine": 0.8283335544622461,
+    "random_mean_max_cosine": 0.8707113700013963,
+    "difference": -0.04237781553915021
+  },
+  {
+    "table": "B91",
+    "actual_k": 171,
+    "camera_counts": [
+      91,
+      80
+    ],
+    "selected_mean_max_cosine": 0.8534872785305523,
+    "random_mean_max_cosine": 0.8950544755537045,
+    "difference": -0.04156719702315226
+  },
+  {
+    "table": "B92",
+    "actual_k": 136,
+    "camera_counts": [
+      76,
+      60
+    ],
+    "selected_mean_max_cosine": 0.7954093938958314,
+    "random_mean_max_cosine": 0.8713421063487552,
+    "difference": -0.07593271245292377
+  },
+  {
+    "table": "B93",
+    "actual_k": 155,
+    "camera_counts": [
+      87,
+      68
+    ],
+    "selected_mean_max_cosine": 0.8476172150270227,
+    "random_mean_max_cosine": 0.8834663194424275,
+    "difference": -0.03584910441540479
+  },
+  {
+    "table": "B94",
+    "actual_k": 192,
+    "camera_counts": [
+      106,
+      86
+    ],
+    "selected_mean_max_cosine": 0.8744396353925774,
+    "random_mean_max_cosine": 0.9055139246553179,
+    "difference": -0.031074289262740473
+  },
+  {
+    "table": "B95",
+    "actual_k": 133,
+    "camera_counts": [
+      63,
+      70
+    ],
+    "selected_mean_max_cosine": 0.8053698738558959,
+    "random_mean_max_cosine": 0.8719070418121321,
+    "difference": -0.06653716795623621
+  },
+  {
+    "table": "B96",
+    "actual_k": 189,
+    "camera_counts": [
+      97,
+      92
+    ],
+    "selected_mean_max_cosine": 0.8907797917374805,
+    "random_mean_max_cosine": 0.9032494544390982,
+    "difference": -0.012469662701617756
+  },
+  {
+    "table": "B97",
+    "actual_k": 141,
+    "camera_counts": [
+      75,
+      66
+    ],
+    "selected_mean_max_cosine": 0.8003389608428345,
+    "random_mean_max_cosine": 0.8756862991958311,
+    "difference": -0.07534733835299656
+  },
+  {
+    "table": "B98",
+    "actual_k": 148,
+    "camera_counts": [
+      75,
+      73
+    ],
+    "selected_mean_max_cosine": 0.8471549528843432,
+    "random_mean_max_cosine": 0.8817680151356413,
+    "difference": -0.03461306225129812
+  },
+  {
+    "table": "B99",
+    "actual_k": 124,
+    "camera_counts": [
+      62,
+      62
+    ],
+    "selected_mean_max_cosine": 0.7955290572717706,
+    "random_mean_max_cosine": 0.8615639822775734,
+    "difference": -0.06603492500580277
+  },
+  {
+    "table": "B100",
+    "actual_k": 187,
+    "camera_counts": [
+      95,
+      92
+    ],
+    "selected_mean_max_cosine": 0.8840088759480624,
+    "random_mean_max_cosine": 0.9031243873031383,
+    "difference": -0.01911551135507583
+  }
+]

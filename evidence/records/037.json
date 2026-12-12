@@ -1,0 +1,18 @@
+{
+  "batch": "独立互异词表 / 880回合",
+  "method": "100-token 表 B07 自然正票集合",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "四套件40任务",
+  "state": "0",
+  "episodes": 40,
+  "mean_k": 87.77807469650165,
+  "successes": 36,
+  "success_rate": 0.9,
+  "calls": 925,
+  "overlap": null,
+  "detail": "u100_B07",
+  "basis": "先回合内平均，再回合等权",
+  "mean_k_per_call": null,
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

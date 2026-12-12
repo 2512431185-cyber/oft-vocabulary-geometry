@@ -1,0 +1,41 @@
+{
+  "vocabulary_lengths": [
+    100,
+    500
+  ],
+  "visual_budgets": [
+    20,
+    25,
+    30,
+    35
+  ],
+  "arms": [
+    "L100_K20",
+    "L100_K25",
+    "L100_K30",
+    "L100_K35",
+    "L500_K20",
+    "L500_K25",
+    "L500_K30",
+    "L500_K35"
+  ],
+  "sampling": "reuse prior100 table; add400 random eligible IDs without replacement to form500; fixed tables shared across K and suites",
+  "seed": 20261210500,
+  "selection": "512 row argmax hard votes; rank positive counts descending; stable index tie break; retain min(K,positive_count); do not fill",
+  "suites": [
+    "spatial",
+    "object",
+    "goal",
+    "10"
+  ],
+  "tasks_per_suite": 10,
+  "state": 0,
+  "episodes": 320,
+  "model": "OFT native vision/projector/text/proprio/actions",
+  "pruning_inputs": "native projected vision + native proprio vector + random token embeddings",
+  "action_instruction": "original task instruction unchanged",
+  "precision": "BF16",
+  "attention": "official fork bidirectional SDPA,32layers",
+  "cpu_offload": "same validated offload.py as preceding100-token experiment",
+  "stopping": "automatic final audit after320; failure stop; STOP_NEW checked before each episode"
+}

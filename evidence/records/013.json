@@ -1,0 +1,18 @@
+{
+  "batch": "历史原生实验 / 硬投票固定预算",
+  "method": "硬投票 K=35；原始任务指令 T",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "四套件40任务",
+  "state": "0",
+  "episodes": 40,
+  "mean_k": 29.539771402574033,
+  "successes": 14,
+  "success_rate": 0.35,
+  "calls": 1434,
+  "overlap": null,
+  "detail": "hardvote16/T_35",
+  "basis": "先回合内平均，再回合等权",
+  "mean_k_per_call": null,
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

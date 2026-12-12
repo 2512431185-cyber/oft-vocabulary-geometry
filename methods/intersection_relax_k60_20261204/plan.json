@@ -1,0 +1,26 @@
+{
+  "experiment": "Relax100-table intersection until first strictly greater than60; uniform random trim; authorized terminal random padding",
+  "suites": [
+    "spatial",
+    "object",
+    "goal",
+    "10"
+  ],
+  "tasks_per_suite": 10,
+  "state": 0,
+  "arm": "relax100_K60",
+  "target_k": 60,
+  "groups_manifest_sha256": "089a33001225380262c320a96be376f2cbd072a61af539d3094bc97213352683",
+  "inherited_sources": {
+    "evaluate.py": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+    "native_oft_core.py": "3d533f8e13a491a3e56be97e9d2dd4f38abf9829d7674de6ae8d49d77e26aabb",
+    "native_oft_entry.py": "312401c8462e104d44861e79c0b7cb9b5618130fb02ec51eca8b86141a47a94c"
+  },
+  "trim_seed": 202612046040,
+  "terminal_rule": "pad_from_unselected",
+  "removal_order": "Fixed previous groups_manifest.removal_order, same for all frames/tasks; final B9",
+  "protocol": "At each policy decision encode current OFT dual images and nativeP; score each original disjoint300-token table. Compute nested intersections by removing the fixed order from100 down to1. First count strictly>60: uniformly delete count-60 distinct positions. Exact60 before final does not stop; if final1-table count==60 keep it. If final count<60 retain all existing positions and randomly sample 60-count distinct positions from their complement within512. No vote-rank topK. Original task action instruction and32 official bidirectionalSDPA layers unchanged.",
+  "terminal_authorization": "User: 随机选几个补到60",
+  "episodes": 40,
+  "source_tables": "Same100 disjoint300-token tables as previous first-frame and deletion experiments; no redraw"
+}

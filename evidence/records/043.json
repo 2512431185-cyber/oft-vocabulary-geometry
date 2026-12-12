@@ -1,0 +1,18 @@
+{
+  "batch": "100表交集逐步放宽",
+  "method": "首次超过60随机裁剪；不足60随机补位",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "四套件40任务",
+  "state": "0",
+  "episodes": 40,
+  "mean_k": 60,
+  "successes": 38,
+  "success_rate": 0.95,
+  "calls": 836,
+  "overlap": null,
+  "detail": "",
+  "basis": "先回合内平均，再回合等权",
+  "mean_k_per_call": null,
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

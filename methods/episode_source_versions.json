@@ -1,0 +1,67 @@
+{
+  "10": {
+    "official_forward_sha256": "3aac24cec583a6ef5f60b6ec634a8bd3c8377784c5c63c8cc14cb6790554c52e",
+    "implementation_sha256": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+    "selector_source_sha256": "12235c1f3514d386835972c6a321a110f3e89ae7857e6dd1f609fe049189c525",
+    "unnorm_key": "libero_10_no_noops",
+    "native_implementation": {
+      "evaluate.py": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+      "evaluate_sets.py": "1901d22345cfd9af9aa5bc9b561c166e468f424d0a14d1e10e2cbc6342ecdac3",
+      "evaluate_colmean.py": "fcc512f1dec6a89590624ed00156e39b29aa2e38831472c972ce5dbbd77f19da",
+      "evaluate_hardvote.py": "3c8efca3583a738e8258b042b0f908a74179f5633eea4ecca6f94ba600d63cdf",
+      "followup.py": "4225a0378be947bb5084d6b8e048ea1aa39390d027a02939b80406ac00f28405",
+      "independent_banks.py": "b61ee5a7108b3778c261874ad938054817f98ed4380e48d02103169ad3556d30",
+      "consensus.py": "2fa2f8e3996dcadaf1901a96fb436ca4ded8cf09459fc5ce6af81169cfe1bb84",
+      "frozen_budget.py": "93a16928f488844c9abaec81b3af3bdcf68b852cdd2bb2e849cad7aeffab7e8a",
+      "yoked.py": "466b4a0b4ce6d1de6e65a4c95d16b8058656bcb7f4f64931fe5b115d48a29234",
+      "object_intervention.py": "53981eed5b2fe0c593b481d0eb2ebf5eb5b897749a318587b8db9cc9d26e12ae",
+      "initial_ablation.py": "464004b7bf19bd8fb180504703002de75a47af4e1aa0514eac702fd42a0ad5d8",
+      "camera_evaluation.py": "47cf82a1ebe4458f003ae281f549ef2257ba256fac2e9c4dd78377d2472e852d",
+      "native_oft_core.py": "3d533f8e13a491a3e56be97e9d2dd4f38abf9829d7674de6ae8d49d77e26aabb",
+      "native_oft_worker.py": "c7f54fa9b7d58c9e4849fc33e81e301b3c3329368a0f1c4b90440f2592a4b7a7",
+      "native_oft_entry.py": "312401c8462e104d44861e79c0b7cb9b5618130fb02ec51eca8b86141a47a94c",
+      "native_oft_manifest.json": "bf57bb76d6063afc4560a4be0f0efcda76022f4a2167c142fa92ac0d0e058cb7",
+      "token_bank.json": "bfd62a4f665c3dfa565f93e8e5ae6a735063554599c80c17aafb613895a29229",
+      "native_oft_worker.sh": "dfab01c7b894febc85c0f265b0c1a6af2c3a0e9885ef9884952276dd826e48a7",
+      "hardvote_protocol.py": "1aa01dc444549325ed3bc8a8edcc2bbb7dde24a9740cdfa162d0f6a5d6740250",
+      "colmean_protocol.py": "c9159b9bca6d32b0c1e4a6e5b3c5bed58d85f90f35d703dbf6227eb771f9d3af",
+      "comvla_ca64473.zip": "d4f7bcae0c9b26df2ee920c0ca4f6bf2bdef9ba6394f48d190a060c3c6ea9e2b"
+    }
+  },
+  "14": {
+    "official_forward_sha256": "3aac24cec583a6ef5f60b6ec634a8bd3c8377784c5c63c8cc14cb6790554c52e",
+    "implementation_sha256": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+    "selector_source_sha256": "12235c1f3514d386835972c6a321a110f3e89ae7857e6dd1f609fe049189c525",
+    "unnorm_key": "libero_10_no_noops"
+  },
+  "15": {
+    "official_forward_sha256": "3aac24cec583a6ef5f60b6ec634a8bd3c8377784c5c63c8cc14cb6790554c52e",
+    "implementation_sha256": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+    "selector_source_sha256": "12235c1f3514d386835972c6a321a110f3e89ae7857e6dd1f609fe049189c525",
+    "unnorm_key": "libero_10_no_noops"
+  },
+  "41": {
+    "official_forward_sha256": "3aac24cec583a6ef5f60b6ec634a8bd3c8377784c5c63c8cc14cb6790554c52e",
+    "implementation_sha256": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+    "selector_source_sha256": "12235c1f3514d386835972c6a321a110f3e89ae7857e6dd1f609fe049189c525",
+    "unnorm_key": "libero_10_no_noops"
+  },
+  "43": {
+    "official_forward_sha256": "3aac24cec583a6ef5f60b6ec634a8bd3c8377784c5c63c8cc14cb6790554c52e",
+    "implementation_sha256": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+    "selector_source_sha256": "12235c1f3514d386835972c6a321a110f3e89ae7857e6dd1f609fe049189c525",
+    "unnorm_key": "libero_10_no_noops"
+  },
+  "95": {
+    "official_forward_sha256": "3aac24cec583a6ef5f60b6ec634a8bd3c8377784c5c63c8cc14cb6790554c52e",
+    "implementation_sha256": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+    "selector_source_sha256": "12235c1f3514d386835972c6a321a110f3e89ae7857e6dd1f609fe049189c525",
+    "unnorm_key": "libero_10_no_noops"
+  },
+  "103": {
+    "official_forward_sha256": "3aac24cec583a6ef5f60b6ec634a8bd3c8377784c5c63c8cc14cb6790554c52e",
+    "implementation_sha256": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+    "selector_source_sha256": "12235c1f3514d386835972c6a321a110f3e89ae7857e6dd1f609fe049189c525",
+    "unnorm_key": "libero_10_no_noops"
+  }
+}

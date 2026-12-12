@@ -1,0 +1,13 @@
+{
+  "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/runtime/oft_native/vendor/algorithm/modeling_prismatic.py",
+  "source_sha256": "12235c1f3514d386835972c6a321a110f3e89ae7857e6dd1f609fe049189c525",
+  "lines": [
+    49,
+    91
+  ],
+  "hidden_size": 4096,
+  "num_patches": 512,
+  "noise_scale": null,
+  "scale_factor": 0.015625,
+  "scope": "Original class init, set_noise_scale, rms_norm, get_score, score_to_mask; no model or tokenizer imports."
+}

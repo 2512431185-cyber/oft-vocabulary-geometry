@@ -1,0 +1,67 @@
+{
+  "scope": "Non-dynamics method evidence, archival source excerpts, and retained closed-loop episodes",
+  "execution": "Scripts are source evidence. Old absolute paths are archival; new runs require current isolated OFT bootstrap adaptation.",
+  "formula": {
+    "d": 4096,
+    "N": 512,
+    "rms": "R(x)=x / sqrt(mean(x^2)+1e-6), accumulate FP32 then return input dtype",
+    "readback": "q_i=R(SDPA(R(V_i),R(U),R(U)))",
+    "return_score": "s_ij=q_i dot R(V_j) / 64",
+    "ballot": "argmax over j for each of 512 rows; PyTorch argmax takes first index on ties",
+    "selection": "Natural=all positive vote receivers; TopK=positive receivers sorted by (-votes,index), truncate K, then sort physical ids increasing",
+    "pruning_location": "Native OFT post-vision-projector output, before first language layer; U contains one native projected proprioception plus pruning text embeddings.",
+    "actions": "Original task prompt + state remain action input. Preserve selected visual original positions; 32-layer official fork bidirectional SDPA, BF16."
+  },
+  "evaluation": {
+    "suites": [
+      "spatial",
+      "object",
+      "goal",
+      "10"
+    ],
+    "tasks_per_suite": 10,
+    "initial_state": 0,
+    "rollout_seed": 7,
+    "action_chunk": 8,
+    "step_limits": {
+      "10": 520,
+      "spatial": 220,
+      "object": 280,
+      "goal": 300
+    },
+    "retention": "Per-episode arithmetic mean of calls.ids length, then episodes equal-weight; include successes and failures.",
+    "paired_tests": "Object8, Long4, Long6: state indices0–9, seed7; two non-dynamics methods only in this package."
+  },
+  "vocabularies": {
+    "L100": {
+      "seed": 20261210100
+    },
+    "L500": {
+      "seed": 20261210500,
+      "nesting": "Prior100 plus400 distinct eligible IDs"
+    },
+    "L300_L1000_K25_35": {
+      "seed": 202612102535,
+      "nesting": "300 prefix of1000"
+    },
+    "L1000_K45_60": {
+      "seed": 202612034560,
+      "nesting": "Different batch; not assume same1000 as K25/35"
+    },
+    "consensus100x300": {
+      "draw_seed": 2026120430000,
+      "removal_seed": 20261204100,
+      "source": "methods/intersection100_orthogonal300_20261204/download/groups_manifest.json",
+      "disjoint": true,
+      "rule": "30000 distinct IDs sampled once then consecutive100x300; fixed removal order; N-table level retains suffix of order, no cap/pad."
+    }
+  },
+  "relaxed60": {
+    "strict_crossing": "Start100-table intersection and remove in fixed order until first size >60; trim uniform random excess.",
+    "terminal": "If no size >60 by final one-table set: keep it if size60; padded variant fills below60 from unselected512; no-pad variant retains below60.",
+    "trim_seed": 202612046040,
+    "seed_material": "[trim_seed,suite_index,task_id,state_index,call_index]"
+  },
+  "model_versions": "Four manifests list exact tensor/config/tokenizer/component SHA. Their machine/software fields describe manifest provenance, not proof all historical runs used that GPU.",
+  "source_versions": "episode_source_versions.json and original per-episode source hashes bind actual historical methods."
+}

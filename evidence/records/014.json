@@ -1,0 +1,18 @@
+{
+  "batch": "历史原生实验 / 配对干预",
+  "method": "保留全部 512 个位置",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "四套件40任务",
+  "state": "0",
+  "episodes": 40,
+  "mean_k": 512.0,
+  "successes": 40,
+  "success_rate": 1.0,
+  "calls": 776,
+  "overlap": null,
+  "detail": "paired0/full",
+  "basis": "先回合内平均，再回合等权",
+  "mean_k_per_call": null,
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "level": "reaggregation of saved winners and independent CPU geometric coverage recomputation",
+  "frame_count": 1,
+  "policy_runs": 0,
+  "checked_records": 160,
+  "votes_per_record": 512,
+  "no_proprio_top20_overlap": {
+    "values": [
+      19,
+      19,
+      19,
+      18,
+      19,
+      19,
+      19,
+      19,
+      18,
+      19,
+      19,
+      19
+    ],
+    "mean": 18.833333333333332
+  },
+  "coverage": {
+    "20": {
+      "n_tables": 100,
+      "random_masks_per_table": 20,
+      "selected_mean": 0.5856075808613518,
+      "camera_matched_random_mean": 0.654708148943802
+    },
+    "35": {
+      "n_tables": 100,
+      "random_masks_per_table": 20,
+      "selected_mean": 0.6594501973312719,
+      "camera_matched_random_mean": 0.7267943156703298
+    },
+    "natural": {
+      "n_tables": 100,
+      "random_masks_per_table": 20,
+      "selected_mean": 0.8280426756601155,
+      "camera_matched_random_mean": 0.8791459008343315
+    }
+  },
+  "not_reexecuted": "BF16 model-embedding interventions; saved row winners verified, no GPU policy run"
+}

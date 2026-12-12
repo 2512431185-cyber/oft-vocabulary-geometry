@@ -1,0 +1,16 @@
+[
+  {
+    "file": "LICENSE_LightVLA",
+    "sha256": "7fe7cd5e73bf0a5e7dd7917bd8fb5fa94b7516c808cc9a705e7f1f7bb2857356",
+    "bytes": 1171,
+    "source": "/root/autodl-tmp/lightvla-project/workspaces/oft_eval/repos/LightVLA/LICENSE",
+    "upstream": "https://github.com/LiAutoAD/LightVLA/blob/main/LICENSE"
+  },
+  {
+    "file": "LICENSE_OpenVLA-OFT",
+    "sha256": "53f449ef3886b1ccd71039d9a75a9f503fda1a6912e4095d1d72e2ac7b8767bd",
+    "bytes": 1096,
+    "source": "/root/autodl-tmp/lightvla-project/workspaces/oft_eval/repos/LightVLA/LICENSE_OpenVLA-OFT",
+    "upstream": "https://github.com/LiAutoAD/LightVLA/blob/main/LICENSE_OpenVLA-OFT"
+  }
+]

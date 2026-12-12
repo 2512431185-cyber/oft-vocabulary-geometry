@@ -1,0 +1,18 @@
+{
+  "batch": "随机千token硬投票",
+  "method": "K45；1000个互异token；正票不足不补位",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "四套件40任务",
+  "state": "0",
+  "episodes": 40,
+  "mean_k": 44.96008403361345,
+  "successes": 30,
+  "success_rate": 0.75,
+  "calls": 1049,
+  "overlap": null,
+  "detail": "",
+  "basis": "先回合内平均，再回合等权",
+  "mean_k_per_call": null,
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

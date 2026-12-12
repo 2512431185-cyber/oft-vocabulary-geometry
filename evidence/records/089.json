@@ -1,0 +1,17 @@
+{
+  "batch": "300-token词表严格交集扫描",
+  "method": "1张300-token表严格交集",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "四套件40任务",
+  "state": "0",
+  "episodes": 40,
+  "mean_k": 125.69657214405117,
+  "mean_k_per_call": 122.24213075060533,
+  "successes": 38,
+  "success_rate": 0.95,
+  "calls": 826,
+  "detail": "固定嵌套词表；不裁剪、不补位；原指令硬投票仅作旁路探针",
+  "basis": "先回合内按决策平均，再回合等权",
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

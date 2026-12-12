@@ -1,0 +1,18 @@
+{
+  "batch": "历史原生实验 / 自然正票复核",
+  "method": "原始任务指令 T",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "四套件40任务",
+  "state": "0",
+  "episodes": 40,
+  "mean_k": 36.51746678072529,
+  "successes": 16,
+  "success_rate": 0.4,
+  "calls": 1375,
+  "overlap": null,
+  "detail": "sets36_newhost/T",
+  "basis": "先回合内平均，再回合等权",
+  "mean_k_per_call": null,
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Strict intersections of $M$ distinct 300-token query tables from a fixed nested pool. Each set is the complete strict intersection. Each condition uses 40 tasks, initial state 0. $\bar K$ is the episode-equal mean retained token count; the full-input baseline is shown separately.}
+\label{tab:intersection}
+\begin{tabular}{lrrr}
+\toprule
+Condition & $M$ & S/40 & $\bar K$ \\
+\midrule
+Full visual input & --- & 40/40 & 512.00 \\
+Strict intersection & 1 & 38/40 & 125.70 \\
+Strict intersection & 5 & 37/40 & 56.23 \\
+Strict intersection & 8 & 34/40 & 43.68 \\
+Strict intersection & 10 & 33/40 & 40.73 \\
+Strict intersection & 25 & 28/40 & 29.69 \\
+Strict intersection & 50 & 17/40 & 24.73 \\
+Strict intersection & 75 & 13/40 & 22.41 \\
+Strict intersection & 100 & 8/40 & 21.06 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Three selected tasks, each evaluated at the same 10 initial states (0--9) per method. Actual budgets differ; each row is a separate task-specific evaluation. $\bar K$ is the episode-equal mean retained visual tokens.}
+\label{tab:initialstates}
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{100-token Top25} & \multicolumn{2}{c}{300-token, $M=5$} \\
+Task & S/10 & $\bar K$ & S/10 & $\bar K$ \\
+\midrule
+Object8 & 1/10 & 25.00 & 6/10 & 71.27 \\
+Long4 & 0/10 & 25.00 & 4/10 & 55.02 \\
+Long6 & 2/10 & 25.00 & 7/10 & 47.28 \\
+\bottomrule
+\end{tabular}
+\end{table}

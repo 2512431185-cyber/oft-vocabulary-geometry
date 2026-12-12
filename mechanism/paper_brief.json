@@ -1,0 +1,35 @@
+{
+  "central_claim": "模型词向量几何驱动的视觉筛选：静态词嵌入的公共方向、各向异性及相对视觉朝向影响读回—回投映射。",
+  "paper_thread": "机制公式与同帧干预 → 互异词表TopK闭环 → 多表严格交集的预算与成功率关系",
+  "exact_math": [
+    "For normalized visual x and normalized dictionary u_j, a_j(x)=softmax(x dot u_j/64), q(x)=sum_j a_j u_j. Final RMS of q does not affect its row argmax over equal-norm visual candidates.",
+    "q(x)=64*gradient_x log(sum_j exp(x dot u_j/64)); derivative dq/dx=Cov_a(u)/64. This derivative is PSD but anisotropic; it is not a proof of a global contraction or task usefulness.",
+    "For any fixed dictionary mean mu, q(x)=mu+sum_j a_j(x)*(u_j-mu), exactly. The common term supplies a shared directional bias; the residual supplies query-dependent corrections.",
+    "A small-logit expansion gives q approximately mu+Cov_uniform(u)*x/64. Actual softmax must be retained: archived first-frame random1000 linear approximation matches roughly85% of row winners, while original task text is below1%.",
+    "512 visual queries always cast512 votes. Increasing dictionary size changes their destinations; it does not create more ballots or guarantee larger retained sets."
+  ],
+  "frame": {
+    "suite": "spatial",
+    "task": 0,
+    "state": 0,
+    "stage": "first observation",
+    "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "input_sha256": "3a52b09f23b0da66af9bcbba6bd1947431acf5eedd751271a18d875fc1a067c5",
+    "visual": "Native OFT post-projector 512 × 4096 BF16; 256 external camera + 256 wrist camera",
+    "dictionary": "Native OFT embed_tokens.weight; 300 vectors + native projected proprioception P unless noP",
+    "seed": 2026121101,
+    "repeats": 12
+  },
+  "construction": {
+    "real": "Each repeat samples 1000 unique IDs without replacement from archived 30000-ID pool; lengths 35/100/300/500/1000 are nested prefixes within a repeat.",
+    "centered": "Normalize archived 30000 embeddings with RMS; take their global empirical mean; subtract from the 300 normalized vectors; cast BF16; selector RMS-normalizes again.",
+    "rotated": "A common random signed coordinate permutation of 4096 dimensions is applied to all 300 text vectors; fixed V and P. This is an orthogonal transform (may include reflection), not Haar-random dense rotation.",
+    "gaussian": "300 × 4096 independent standard normal entries from torch CUDA generator; cast BF16; selector RMS-normalizes.",
+    "precision": "Archived winners and intervention masks use canonical BF16 selector. FP32 diagnostics are distinct fields."
+  },
+  "writing": {
+    "owner": "Lead coursework chat writes, analyzes and plots; 副手5 verifies final claims/numbers/style.",
+    "style": "Conclusion-first, direct evidence and precise scope; no defensive prose or repetitive disclaimers.",
+    "exclude": "No dynamics data or retired closed-loop comparisons; current geometry experiments are selector-only, action_calls=0."
+  }
+}

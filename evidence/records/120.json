@@ -1,0 +1,17 @@
+{
+  "batch": "指令屏蔽闭环",
+  "method": "第64步后屏蔽全部任务词，保留本体与模板",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "Goal0：拉开中间抽屉",
+  "state": "0",
+  "episodes": 1,
+  "mean_k": 512.0,
+  "mean_k_per_call": 512,
+  "successes": 1,
+  "success_rate": 1.0,
+  "calls": 17,
+  "detail": "官方双向MATH SDPA；共享基线只计一次；单回合",
+  "basis": "先回合内按决策平均，再回合等权",
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

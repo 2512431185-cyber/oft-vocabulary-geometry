@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "scope": "one fixed spatial task0/state0 first observation; geometry diagnostic only",
+  "model_forwards": 0,
+  "simulator_steps": 0,
+  "random_seed": 2026121103,
+  "random_masks_per_table_per_budget": 20,
+  "source_sha256": {
+    "frozen_inputs.npz": "3a52b09f23b0da66af9bcbba6bd1947431acf5eedd751271a18d875fc1a067c5",
+    "groups_results.json": "8dc9611dc2666f9f29150391d0cec4845b92683ba7f3defd1a6bfac6c821df23",
+    "coordinate_result.json": "d85f7237a25df287413634232d94157371c8232cd5517b02786d8d3985dd1a10",
+    "visual_support.json": "038edcf515dc93b0f5ac5ff3474284f012f19b5e0268e486bc42154c63e87d0e"
+  },
+  "correlations": {
+    "raw_visual_l2": {
+      "support_spearman": 0.05727277678080236,
+      "mean_vote_spearman": 0.07545385801017286
+    },
+    "visual_mean_cosine": {
+      "support_spearman": -0.4012525558376792,
+      "mean_vote_spearman": -0.3898252799310159
+    },
+    "visual_nearest_neighbor_indegree": {
+      "support_spearman": -0.06640377361798466,
+      "mean_vote_spearman": -0.0506521757519851
+    }
+  },
+  "self_retention": {
+    "natural_k": {
+      "mean": 148.11,
+      "std": 20.025431331184855,
+      "min": 107.0,
+      "max": 207.0
+    },
+    "self_winning": {
+      "mean": 144.17,
+      "std": 19.78790287018814,
+      "min": 105.0,
+      "max": 205.0
+    },
+    "fraction_of_retained_that_win_own_query": {
+      "mean": 0.9732732392780327,
+      "std": 0.012351717341849327,
+      "min": 0.9216867469879518,
+      "max": 0.9935483870967742
+    },
+    "winner_same_camera_fraction": {
+      "mean": 0.7903515625,
+      "std": 0.06365223287904581,
+      "min": 0.63671875,
+      "max": 0.97265625
+    },
+    "nonself_winner_visual_cosine_rank": {
+      "mean": 229.8813582361417,
+      "std": 220.53519081947388,
+      "min": 2.0,
+      "max": 512.0
+    },
+    "coordinate_self_winning": 388,
+    "coordinate_retained": 402
+  },
+  "coverage_controls": {
+    "20": {
+      "actual_coverage": {
+        "mean": 0.5856075808613518,
+        "std": 0.02993741499123232,
+        "min": 0.522080591345545,
+        "max": 0.6533458978464239
+      },
+      "matched_random_coverage": {
+        "mean": 0.654708148943802,
+        "std": 0.007115413116077677,
+        "min": 0.624929219080026,
+        "max": 0.6667928152791962
+      },
+      "paired_difference": {
+        "mean": -0.06910056808245002,
+        "std": 0.02926243736327398,
+        "min": -0.13603234411515774,
+        "max": -0.004300611595479342
+      },
+      "tables_selected_above_random_mean": 0
+    },
+    "35": {
+      "actual_coverage": {
+        "mean": 0.6594501973312719,
+        "std": 0.023954507710660176,
+        "min": 0.6113705591615957,
+        "max": 0.7203175849986921
+      },
+      "matched_random_coverage": {
+        "mean": 0.7267943156703298,
+        "std": 0.003700784410963155,
+        "min": 0.7149792666844454,
+        "max": 0.7335767358554717
+      },
+      "paired_difference": {
+        "mean": -0.06734411833905775,
+        "std": 0.024337055145316276,
+        "min": -0.11824547309942335,
+        "max": 0.0008564206704362309
+      },
+      "tables_selected_above_random_mean": 1
+    },
+    "natural": {
+      "actual_coverage": {
+        "mean": 0.8280426756601155,
+        "std": 0.033928653191529545,
+        "min": 0.7331648474281449,
+        "max": 0.9004160413106184
+      },
+      "matched_random_coverage": {
+        "mean": 0.8791459008343315,
+        "std": 0.012678767152756454,
+        "min": 0.8481866234516808,
+        "max": 0.9102253787951039
+      },
+      "paired_difference": {
+        "mean": -0.051103225174216005,
+        "std": 0.02313153677356308,
+        "min": -0.1287750396101146,
+        "max": -0.009432149660260403
+      },
+      "tables_selected_above_random_mean": 0
+    }
+  },
+  "limitations": [
+    "Only one observed frame; not generalization across tasks/frames.",
+    "Random controls exactly match total and per-camera retained counts on this frozen frame, not trajectories.",
+    "Mean-max cosine measures geometric representation in this feature space, not task success or action contribution.",
+    "Raw norms are correlations only; actual selector normalizes each vector before matching.",
+    "100 tables are disjoint subsets of one30000-ID sample; neither table statistics nor 512 tokens justify independent clinical-style significance claims."
+  ]
+}

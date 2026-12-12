@@ -1,0 +1,18 @@
+{
+  "batch": "原生随机词表长度",
+  "method": "500个互异文本token，自然正票集合",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "四套件40任务",
+  "state": "0",
+  "episodes": 40,
+  "mean_k": 132.48729002864712,
+  "successes": 39,
+  "success_rate": 0.975,
+  "calls": 811,
+  "overlap": null,
+  "detail": "D500",
+  "basis": "先回合内平均，再回合等权",
+  "mean_k_per_call": null,
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

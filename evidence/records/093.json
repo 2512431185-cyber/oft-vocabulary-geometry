@@ -1,0 +1,17 @@
+{
+  "batch": "300/1000-token硬投票",
+  "method": "1000互异token词表＋Top25硬投票",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "四套件40任务",
+  "state": "0",
+  "episodes": 40,
+  "mean_k": 24.9975,
+  "mean_k_per_call": 24.998515219005196,
+  "successes": 17,
+  "success_rate": 0.425,
+  "calls": 1347,
+  "detail": "不足K不补位；OFT BF16；原指令＋本体执行动作",
+  "basis": "先回合内按决策平均，再回合等权",
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

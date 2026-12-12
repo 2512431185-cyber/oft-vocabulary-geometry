@@ -1,0 +1,18 @@
+{
+  "batch": "独立互异词表 / 880回合",
+  "method": "100-token 表 B01、B02、B04、B05、B06、B08、B09、B10 严格交集",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "四套件40任务",
+  "state": "0",
+  "episodes": 40,
+  "mean_k": 18.070315344986398,
+  "successes": 7,
+  "success_rate": 0.175,
+  "calls": 1567,
+  "overlap": null,
+  "detail": "qualified100；按同40任务初态0成绩筛表后再评估；事后筛选，非留出",
+  "basis": "先回合内平均，再回合等权",
+  "mean_k_per_call": null,
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

@@ -1,0 +1,120 @@
+{
+  "scope": "Non-dynamics frozen-frame selector geometry and synthetic mathematics only",
+  "source_root": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211",
+  "files": [
+    {
+      "path": "main_probe/summary.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/main_probe/summary.json",
+      "sha256": "04eab78f82416e1f1868cd9c07036a920f0a246c34d06eb16b250c1466818cb4",
+      "bytes": 53700
+    },
+    {
+      "path": "main_probe/records.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/main_probe/records.json",
+      "sha256": "5f95589c7c97115916419a135ecc9e9f89fb4d2c6cf209e6d7dd46af296705f3",
+      "bytes": 1136807
+    },
+    {
+      "path": "main_probe/probe.py",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/main_probe/probe.py",
+      "sha256": "8877c3d2899047a8297da510dba099d8cbd3e1985a861781d21c6563070e6942",
+      "bytes": 9617
+    },
+    {
+      "path": "math/math_probe_results.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/math/math_probe_results.json",
+      "sha256": "1b06e9a1e3cb81cd2b640b4e03db3a03ab5bbe9dda9cd5b11f13dab3a5cd9414",
+      "bytes": 7116
+    },
+    {
+      "path": "math/math_probe.py",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/math/math_probe.py",
+      "sha256": "2d2b781d1fac638360072e9b75be5f4edf9d60141c10dfa1344a8d4d3a125443",
+      "bytes": 4467
+    },
+    {
+      "path": "math/main_probe_review.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/math/main_probe_review.json",
+      "sha256": "db0fe36b7663be5ba3c9a42a99c2cb2036edeacc2784f479fea94c0aa3c36efd",
+      "bytes": 1421
+    },
+    {
+      "path": "math/review_main_probe.py",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/math/review_main_probe.py",
+      "sha256": "5e8928d67fb391c6255d5836606aeb31ffd70341b570b3f56f914434b4350243",
+      "bytes": 2955
+    },
+    {
+      "path": "controls/geometry_control_results.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/controls/geometry_control_results.json",
+      "sha256": "35894024aeb0031684904201711b0c6d44ec25df3d9562a2f20dbb20c05d34a0",
+      "bytes": 4484
+    },
+    {
+      "path": "controls/geometry_control_natural_rows.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/controls/geometry_control_natural_rows.json",
+      "sha256": "a6319f47bf52576d1a8716988f107a465bad5b76a75489ee9531991c185a3cc5",
+      "bytes": 25106
+    },
+    {
+      "path": "controls/geometry_control_35_rows.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/controls/geometry_control_35_rows.json",
+      "sha256": "2ee16360fbb38c0c17146b54c6e835e4b2e543c8ad30bf067085c70e75e4fe46",
+      "bytes": 24980
+    },
+    {
+      "path": "controls/geometry_control_20_rows.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/controls/geometry_control_20_rows.json",
+      "sha256": "727d1c5b418667258468cf43312d562b2815142a2cf76b79d008f70650fd971a",
+      "bytes": 24894
+    },
+    {
+      "path": "controls/geometry_control.py",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/controls/geometry_control.py",
+      "sha256": "2f49e5f47f702416f2747a841c065a9db4f9a4422b3cb94f30ef85bba51bbf5f",
+      "bytes": 5682
+    },
+    {
+      "path": "controls/main_probe_cross_review.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/mechanism_study_20261211/controls/main_probe_cross_review.json",
+      "sha256": "1d058514dd4ddd5857815192359f8bbfc02d4b8143209234850e47847ad58073",
+      "bytes": 2929
+    },
+    {
+      "path": "paper_brief.json",
+      "derived": true,
+      "sha256": "1e519766be5b67a01ca92bbcbde4d81f9977733e971a9829286d51eaa79351c9",
+      "bytes": 3070
+    },
+    {
+      "path": "geometry_recomputed.json",
+      "derived": true,
+      "sha256": "5502ab33b569f5e576823beced3146f96e0816f05f1eeb3c4404469c31cb95ed",
+      "bytes": 3862
+    },
+    {
+      "path": "frame_archive/frozen_inputs.npz",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/intersection100_orthogonal300_20261204/download/frozen_inputs.npz",
+      "sha256": "3a52b09f23b0da66af9bcbba6bd1947431acf5eedd751271a18d875fc1a067c5",
+      "bytes": 3344246
+    },
+    {
+      "path": "frame_archive/groups_manifest.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/intersection100_orthogonal300_20261204/download/groups_manifest.json",
+      "sha256": "089a33001225380262c320a96be376f2cbd072a61af539d3094bc97213352683",
+      "bytes": 383467
+    },
+    {
+      "path": "frame_archive/groups_results.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/intersection100_orthogonal300_20261204/download/groups_results.json",
+      "sha256": "8dc9611dc2666f9f29150391d0cec4845b92683ba7f3defd1a6bfac6c821df23",
+      "bytes": 1207638
+    },
+    {
+      "path": "frame_archive/summary.json",
+      "source": "C:/Users/25124/Documents/ChatGPT/自费科研/workspaces/oft_eval/legacy_local/libero40_20261130/intersection100_orthogonal300_20261204/download/summary.json",
+      "sha256": "4317fb5dd6050c790ec40b838f6d7f7ac89941639acb0117fccbd96b012b7cc6",
+      "bytes": 3151
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "k": 512,
+  "visual_selection": "all positive-vote visual positions; no extra visual budget; 512 is only the total available count",
+  "selection_basis": "default_natural_positive_vote_set",
+  "reason": "User specified 100 distinct vocabulary tokens without a visual K; proceeding with native positive-vote set after stating this assumption.",
+  "vocabulary_size": 100,
+  "seed": 20261210100,
+  "suites": [
+    "spatial",
+    "object",
+    "goal",
+    "10"
+  ],
+  "tasks_per_suite": 10,
+  "state": 0,
+  "precision": "BF16",
+  "quantization": false,
+  "compute": "CUDA; partial CPU weight offload",
+  "action_instruction": "original task instruction unchanged",
+  "pruning_inputs": "OFT native projected visual features + native proprio vector + fixed random100 token embeddings"
+}

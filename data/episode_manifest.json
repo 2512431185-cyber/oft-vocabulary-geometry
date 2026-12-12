@@ -1,0 +1,271 @@
+{
+  "scope": "Derived lossless projection of success, identity, layer markers and selected position IDs; original episode JSON contains additional fields",
+  "files": [
+    {
+      "condition_id": 10,
+      "path": "condition_010.jsonl.gz",
+      "episodes": 40,
+      "sha256": "29fd8ce01378fb4cb2d6a065ee717d55ab4d2c73c55c27187912caa151f28edb",
+      "bytes": 34789
+    },
+    {
+      "condition_id": 11,
+      "path": "condition_011.jsonl.gz",
+      "episodes": 40,
+      "sha256": "2fe195a55c3abaa5f64e45494e4b478bb6d79386a830fce64d3eabd40350f444",
+      "bytes": 37553
+    },
+    {
+      "condition_id": 12,
+      "path": "condition_012.jsonl.gz",
+      "episodes": 40,
+      "sha256": "d33230008f4dd3591e680fa376c155c9de2a664aa3e5cb554c8a91c002f20d0e",
+      "bytes": 42072
+    },
+    {
+      "condition_id": 13,
+      "path": "condition_013.jsonl.gz",
+      "episodes": 40,
+      "sha256": "dc453c515f04eb029d12863865c694ac07bd48bb29d9ab57112cc2202fb7a620",
+      "bytes": 44847
+    },
+    {
+      "condition_id": 14,
+      "path": "condition_014.jsonl.gz",
+      "episodes": 40,
+      "sha256": "3a09edc98f0c71ec64b8169fe7e07f220caefa0fb3969af4e0084ed8838eea81",
+      "bytes": 14182
+    },
+    {
+      "condition_id": 15,
+      "path": "condition_015.jsonl.gz",
+      "episodes": 40,
+      "sha256": "acf08a55d6c4671b8ceed64c17f77a87e16bb710fcfc24cc272fee3ad30346d5",
+      "bytes": 88929
+    },
+    {
+      "condition_id": 16,
+      "path": "condition_016.jsonl.gz",
+      "episodes": 40,
+      "sha256": "94d455c012c2efa469554f54f91bb2b10e3c9aa76a1a2f362e125d791d77666e",
+      "bytes": 79972
+    },
+    {
+      "condition_id": 41,
+      "path": "condition_041.jsonl.gz",
+      "episodes": 40,
+      "sha256": "03fb5cdf316f712a9207fcb463fa9947f88251a191bb17eed0ebee884a9749bd",
+      "bytes": 49248
+    },
+    {
+      "condition_id": 42,
+      "path": "condition_042.jsonl.gz",
+      "episodes": 40,
+      "sha256": "9eeb4358afcfb04134a48f1a731469c233e91b2a0c8e5a9d5e155a26513f28b1",
+      "bytes": 53890
+    },
+    {
+      "condition_id": 43,
+      "path": "condition_043.jsonl.gz",
+      "episodes": 40,
+      "sha256": "4eeb577098b02dc37486100055614ecb62ac1b3eed6d46152bffd59aa4dc83f8",
+      "bytes": 51266
+    },
+    {
+      "condition_id": 44,
+      "path": "condition_044.jsonl.gz",
+      "episodes": 40,
+      "sha256": "f9bcbd52e89e5ec0e563e515a0d11e05735a813b2a3e2cf6532492eb316af243",
+      "bytes": 50883
+    },
+    {
+      "condition_id": 82,
+      "path": "condition_082.jsonl.gz",
+      "episodes": 40,
+      "sha256": "8eed543c013b5af596f965e471c70ee00d399867f6a748fd6f6b355a5c58ade9",
+      "bytes": 35695
+    },
+    {
+      "condition_id": 83,
+      "path": "condition_083.jsonl.gz",
+      "episodes": 40,
+      "sha256": "1324ad769a2c86e6063da56562147746659c4ae40b1ed69cae05a0e7c699919c",
+      "bytes": 34571
+    },
+    {
+      "condition_id": 84,
+      "path": "condition_084.jsonl.gz",
+      "episodes": 40,
+      "sha256": "67565606bb5614dc994aa25c8dbf282f6126e0dbd408d7010bed564aca6d2bf3",
+      "bytes": 35423
+    },
+    {
+      "condition_id": 85,
+      "path": "condition_085.jsonl.gz",
+      "episodes": 40,
+      "sha256": "d1bf988744604c55919b27173df5568554f942fc431e3254bdb5dac9e858b662",
+      "bytes": 36962
+    },
+    {
+      "condition_id": 86,
+      "path": "condition_086.jsonl.gz",
+      "episodes": 40,
+      "sha256": "2c2e8d21ddd3dab757773bf15c0dd95deba79a836bce9c8d18b8970e511990e5",
+      "bytes": 42069
+    },
+    {
+      "condition_id": 87,
+      "path": "condition_087.jsonl.gz",
+      "episodes": 40,
+      "sha256": "3e8a398fd482292fced0837c7f0d11e6f3ad5fd3a81f48c688f940147182bd36",
+      "bytes": 43603
+    },
+    {
+      "condition_id": 88,
+      "path": "condition_088.jsonl.gz",
+      "episodes": 40,
+      "sha256": "1efd8bbc5e6caa87af87e45f443632948b91ae92ebf4b5f59cfeedb2646da408",
+      "bytes": 48585
+    },
+    {
+      "condition_id": 89,
+      "path": "condition_089.jsonl.gz",
+      "episodes": 40,
+      "sha256": "9f898dbef6227e14b88cd16f27e3794a7870a4cd3cb6f4b22e52a07577fa0c77",
+      "bytes": 80325
+    },
+    {
+      "condition_id": 91,
+      "path": "condition_091.jsonl.gz",
+      "episodes": 40,
+      "sha256": "f7f9437278ebcd139a4d85255f4f64d17ac3e4bb4156cb8eb49e610f6b915986",
+      "bytes": 37219
+    },
+    {
+      "condition_id": 92,
+      "path": "condition_092.jsonl.gz",
+      "episodes": 40,
+      "sha256": "c627eae3536c24d370d703bf3884f64ce0f211c8fe18931b7bbca84db141c186",
+      "bytes": 41196
+    },
+    {
+      "condition_id": 93,
+      "path": "condition_093.jsonl.gz",
+      "episodes": 40,
+      "sha256": "ce556f51deacfda3624494eea18afdab1ae44cbc03b6cbb9c9c1a6088888abc9",
+      "bytes": 38614
+    },
+    {
+      "condition_id": 94,
+      "path": "condition_094.jsonl.gz",
+      "episodes": 40,
+      "sha256": "cd547c6b92b25efad3108e0136c12be35fca8cadff7a8c1b97389b7497fd63a7",
+      "bytes": 42584
+    },
+    {
+      "condition_id": 95,
+      "path": "condition_095.jsonl.gz",
+      "episodes": 40,
+      "sha256": "9345d1000e475e14d1a659626e2a70d05d782b6251cd0efb4ae98a86562910f0",
+      "bytes": 32776
+    },
+    {
+      "condition_id": 96,
+      "path": "condition_096.jsonl.gz",
+      "episodes": 40,
+      "sha256": "8a340e0f3d9ee224275d0e0ac78f51ce201a79ea20188168edafa65a015c5b17",
+      "bytes": 36941
+    },
+    {
+      "condition_id": 97,
+      "path": "condition_097.jsonl.gz",
+      "episodes": 40,
+      "sha256": "19ade659bfe99bbf1cf9ac8ffbd546429ec3ba503b1580059c694a5d97c96fdd",
+      "bytes": 39850
+    },
+    {
+      "condition_id": 98,
+      "path": "condition_098.jsonl.gz",
+      "episodes": 40,
+      "sha256": "fea963c50bb5093505b09a464bb74b45847393b53201b4d1692897642c753de3",
+      "bytes": 43196
+    },
+    {
+      "condition_id": 99,
+      "path": "condition_099.jsonl.gz",
+      "episodes": 40,
+      "sha256": "d02f14fcc10792c4b11006b5a92babe0c8154d18c7a7d74fca065f085305dc52",
+      "bytes": 31790
+    },
+    {
+      "condition_id": 100,
+      "path": "condition_100.jsonl.gz",
+      "episodes": 40,
+      "sha256": "d2f714a5d28913abcc0c1ce8696e442d7ff2feea85e27af3240b970df71fa235",
+      "bytes": 37631
+    },
+    {
+      "condition_id": 101,
+      "path": "condition_101.jsonl.gz",
+      "episodes": 40,
+      "sha256": "5904ed23517177e2a25f065100c26cb3bf79e0b0ae91ccff16ef0001a92eafe6",
+      "bytes": 39912
+    },
+    {
+      "condition_id": 102,
+      "path": "condition_102.jsonl.gz",
+      "episodes": 40,
+      "sha256": "f5f091fde8bd3823d1ca0a50eae2cf8e36c30746902ba476be74bbdbf248d9c9",
+      "bytes": 43868
+    },
+    {
+      "condition_id": 103,
+      "path": "condition_103.jsonl.gz",
+      "episodes": 40,
+      "sha256": "6daca1f6b16a577cadc3cd90fbedb33fe8ade41a96ad8da66bd6638f92e3564b",
+      "bytes": 65113
+    },
+    {
+      "condition_id": 108,
+      "path": "condition_108.jsonl.gz",
+      "episodes": 10,
+      "sha256": "9f5725c6bd730309242dfb6272ad4cfe5a421f6a47f6ed6e2aec7dd9d97006ac",
+      "bytes": 17130
+    },
+    {
+      "condition_id": 109,
+      "path": "condition_109.jsonl.gz",
+      "episodes": 10,
+      "sha256": "a9f43cc0796a0d9f7285f189bf50e61e78e2c8af3d0d4096357c2d5f91621652",
+      "bytes": 24013
+    },
+    {
+      "condition_id": 112,
+      "path": "condition_112.jsonl.gz",
+      "episodes": 10,
+      "sha256": "96606e08de03c2104aa68b089434cec52b580737b8c3416d28acba56e2367128",
+      "bytes": 16623
+    },
+    {
+      "condition_id": 113,
+      "path": "condition_113.jsonl.gz",
+      "episodes": 10,
+      "sha256": "b17fc6a8c7aeba06a27aeed6c3ef1ce54f277004712d571509c37b44544f32bd",
+      "bytes": 17378
+    },
+    {
+      "condition_id": 116,
+      "path": "condition_116.jsonl.gz",
+      "episodes": 10,
+      "sha256": "9fe5862816b8611255b3b48aac9d3feb8438b1cd45dd47f73d7ba888edfd37e7",
+      "bytes": 9485
+    },
+    {
+      "condition_id": 117,
+      "path": "condition_117.jsonl.gz",
+      "episodes": 10,
+      "sha256": "8b1030f909d840ffa0b5e762cb3504f6cbd15b7eab40ad2467833eb0a8982c5b",
+      "bytes": 15602
+    }
+  ]
+}

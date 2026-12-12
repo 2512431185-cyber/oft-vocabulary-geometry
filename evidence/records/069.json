@@ -1,0 +1,18 @@
+{
+  "batch": "Object4 / Long3 后续闭环",
+  "method": "等间隔网格 / 间隔2，步长3",
+  "model": "OFT",
+  "kind": "闭环",
+  "scope": "Object4",
+  "state": "0",
+  "episodes": 1,
+  "mean_k": 72,
+  "successes": 0,
+  "success_rate": 0.0,
+  "calls": null,
+  "overlap": null,
+  "detail": "执行 280 步",
+  "basis": "先回合内平均，再回合等权",
+  "mean_k_per_call": 72,
+  "verification": "Retained condition from previously verified completed cohort; numeric values unchanged by removal"
+}

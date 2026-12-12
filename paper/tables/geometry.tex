@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Selector-only probe on one fixed Spatial0 initial-state-0 frame with 512 visual positions and fixed proprioception. Each 300-vector construction has 12 repeats; entries are mean $\pm$ sample SD, not confidence intervals. Natural $K$ and self-votes are recomputed from archived BF16 row winners. No decoder or action calls are made. Signed permutation applies the same coordinate permutation and signs to all text vectors; it is not a Haar-random rotation.}
+\label{tab:geometry}
+\begin{tabular}{lrr}
+\toprule
+Dictionary & Natural $K$ & Self-votes \\
+\midrule
+Real token IDs & $158.2 \pm 27.3$ & $153.7 \pm 26.4$ \\
+Global-centered & $485.1 \pm 7.3$ & $484.2 \pm 7.6$ \\
+Signed permutation & $352.6 \pm 42.1$ & $349.5 \pm 42.6$ \\
+Gaussian + RMS & $490.5 \pm 6.1$ & $489.8 \pm 7.0$ \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,514 @@
+{
+  "aggregation_source": "archived_BF16_row_winners",
+  "source": "mechanism/main_probe/records.json",
+  "source_sha256": "5f95589c7c97115916419a135ecc9e9f89fb4d2c6cf209e6d7dd46af296705f3",
+  "frame": {
+    "suite": "spatial",
+    "task": 0,
+    "state": 0,
+    "stage": "first observation",
+    "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "input_sha256": "3a52b09f23b0da66af9bcbba6bd1947431acf5eedd751271a18d875fc1a067c5",
+    "visual": "Native OFT post-projector 512 × 4096 BF16; 256 external camera + 256 wrist camera",
+    "dictionary": "Native OFT embed_tokens.weight; 300 vectors + native projected proprioception P unless noP",
+    "seed": 2026121101,
+    "repeats": 12
+  },
+  "construction": {
+    "real": "Each repeat samples 1000 unique IDs without replacement from archived 30000-ID pool; lengths 35/100/300/500/1000 are nested prefixes within a repeat.",
+    "centered": "Normalize archived 30000 embeddings with RMS; take their global empirical mean; subtract from the 300 normalized vectors; cast BF16; selector RMS-normalizes again.",
+    "rotated": "A common random signed coordinate permutation of 4096 dimensions is applied to all 300 text vectors; fixed V and P. This is an orthogonal transform (may include reflection), not Haar-random dense rotation.",
+    "gaussian": "300 × 4096 independent standard normal entries from torch CUDA generator; cast BF16; selector RMS-normalizes.",
+    "precision": "Archived winners and intervention masks use canonical BF16 selector. FP32 diagnostics are distinct fields."
+  },
+  "action_calls": 0,
+  "decoder_calls": 0,
+  "uncertainty": "Sample SD across repeated dictionary constructions on one frozen frame; not a CI or cross-scene uncertainty",
+  "validation": {
+    "row_winners_recomputed": true,
+    "archived_summary_match": true,
+    "supplied_recomputation_match": true
+  },
+  "groups": [
+    {
+      "family": "real_length_300",
+      "plot_label": "Real",
+      "table_label": "Real token IDs",
+      "n": 12,
+      "records": [
+        {
+          "name": "real_300_r0",
+          "repeat": 0,
+          "k": 156,
+          "self_votes": 153
+        },
+        {
+          "name": "real_300_r1",
+          "repeat": 1,
+          "k": 111,
+          "self_votes": 109
+        },
+        {
+          "name": "real_300_r2",
+          "repeat": 2,
+          "k": 199,
+          "self_votes": 193
+        },
+        {
+          "name": "real_300_r3",
+          "repeat": 3,
+          "k": 190,
+          "self_votes": 182
+        },
+        {
+          "name": "real_300_r4",
+          "repeat": 4,
+          "k": 152,
+          "self_votes": 146
+        },
+        {
+          "name": "real_300_r5",
+          "repeat": 5,
+          "k": 129,
+          "self_votes": 126
+        },
+        {
+          "name": "real_300_r6",
+          "repeat": 6,
+          "k": 144,
+          "self_votes": 139
+        },
+        {
+          "name": "real_300_r7",
+          "repeat": 7,
+          "k": 164,
+          "self_votes": 159
+        },
+        {
+          "name": "real_300_r8",
+          "repeat": 8,
+          "k": 169,
+          "self_votes": 164
+        },
+        {
+          "name": "real_300_r9",
+          "repeat": 9,
+          "k": 140,
+          "self_votes": 137
+        },
+        {
+          "name": "real_300_r10",
+          "repeat": 10,
+          "k": 146,
+          "self_votes": 141
+        },
+        {
+          "name": "real_300_r11",
+          "repeat": 11,
+          "k": 198,
+          "self_votes": 195
+        }
+      ],
+      "k": {
+        "mean": 158.16666666666666,
+        "std_sample": 27.329083187673675,
+        "min": 111,
+        "max": 199,
+        "values": [
+          156,
+          111,
+          199,
+          190,
+          152,
+          129,
+          144,
+          164,
+          169,
+          140,
+          146,
+          198
+        ]
+      },
+      "self_votes": {
+        "mean": 153.66666666666666,
+        "std_sample": 26.400183654090306,
+        "min": 109,
+        "max": 195,
+        "values": [
+          153,
+          109,
+          193,
+          182,
+          146,
+          126,
+          139,
+          159,
+          164,
+          137,
+          141,
+          195
+        ]
+      }
+    },
+    {
+      "family": "centered",
+      "plot_label": "Centered",
+      "table_label": "Global-centered",
+      "n": 12,
+      "records": [
+        {
+          "name": "centered_r0",
+          "repeat": 0,
+          "k": 487,
+          "self_votes": 486
+        },
+        {
+          "name": "centered_r1",
+          "repeat": 1,
+          "k": 475,
+          "self_votes": 474
+        },
+        {
+          "name": "centered_r2",
+          "repeat": 2,
+          "k": 489,
+          "self_votes": 488
+        },
+        {
+          "name": "centered_r3",
+          "repeat": 3,
+          "k": 479,
+          "self_votes": 478
+        },
+        {
+          "name": "centered_r4",
+          "repeat": 4,
+          "k": 494,
+          "self_votes": 493
+        },
+        {
+          "name": "centered_r5",
+          "repeat": 5,
+          "k": 474,
+          "self_votes": 472
+        },
+        {
+          "name": "centered_r6",
+          "repeat": 6,
+          "k": 485,
+          "self_votes": 485
+        },
+        {
+          "name": "centered_r7",
+          "repeat": 7,
+          "k": 496,
+          "self_votes": 496
+        },
+        {
+          "name": "centered_r8",
+          "repeat": 8,
+          "k": 486,
+          "self_votes": 486
+        },
+        {
+          "name": "centered_r9",
+          "repeat": 9,
+          "k": 478,
+          "self_votes": 477
+        },
+        {
+          "name": "centered_r10",
+          "repeat": 10,
+          "k": 486,
+          "self_votes": 485
+        },
+        {
+          "name": "centered_r11",
+          "repeat": 11,
+          "k": 492,
+          "self_votes": 491
+        }
+      ],
+      "k": {
+        "mean": 485.0833333333333,
+        "std_sample": 7.254570137422884,
+        "min": 474,
+        "max": 496,
+        "values": [
+          487,
+          475,
+          489,
+          479,
+          494,
+          474,
+          485,
+          496,
+          486,
+          478,
+          486,
+          492
+        ]
+      },
+      "self_votes": {
+        "mean": 484.25,
+        "std_sample": 7.557356440160564,
+        "min": 472,
+        "max": 496,
+        "values": [
+          486,
+          474,
+          488,
+          478,
+          493,
+          472,
+          485,
+          496,
+          486,
+          477,
+          485,
+          491
+        ]
+      }
+    },
+    {
+      "family": "rotated",
+      "plot_label": "Signed perm.",
+      "table_label": "Signed permutation",
+      "n": 12,
+      "records": [
+        {
+          "name": "rotated_r0",
+          "repeat": 0,
+          "k": 362,
+          "self_votes": 360
+        },
+        {
+          "name": "rotated_r1",
+          "repeat": 1,
+          "k": 361,
+          "self_votes": 359
+        },
+        {
+          "name": "rotated_r2",
+          "repeat": 2,
+          "k": 377,
+          "self_votes": 373
+        },
+        {
+          "name": "rotated_r3",
+          "repeat": 3,
+          "k": 403,
+          "self_votes": 399
+        },
+        {
+          "name": "rotated_r4",
+          "repeat": 4,
+          "k": 378,
+          "self_votes": 375
+        },
+        {
+          "name": "rotated_r5",
+          "repeat": 5,
+          "k": 310,
+          "self_votes": 307
+        },
+        {
+          "name": "rotated_r6",
+          "repeat": 6,
+          "k": 341,
+          "self_votes": 338
+        },
+        {
+          "name": "rotated_r7",
+          "repeat": 7,
+          "k": 365,
+          "self_votes": 361
+        },
+        {
+          "name": "rotated_r8",
+          "repeat": 8,
+          "k": 242,
+          "self_votes": 237
+        },
+        {
+          "name": "rotated_r9",
+          "repeat": 9,
+          "k": 387,
+          "self_votes": 386
+        },
+        {
+          "name": "rotated_r10",
+          "repeat": 10,
+          "k": 348,
+          "self_votes": 345
+        },
+        {
+          "name": "rotated_r11",
+          "repeat": 11,
+          "k": 357,
+          "self_votes": 354
+        }
+      ],
+      "k": {
+        "mean": 352.5833333333333,
+        "std_sample": 42.102598350681255,
+        "min": 242,
+        "max": 403,
+        "values": [
+          362,
+          361,
+          377,
+          403,
+          378,
+          310,
+          341,
+          365,
+          242,
+          387,
+          348,
+          357
+        ]
+      },
+      "self_votes": {
+        "mean": 349.5,
+        "std_sample": 42.590011633117584,
+        "min": 237,
+        "max": 399,
+        "values": [
+          360,
+          359,
+          373,
+          399,
+          375,
+          307,
+          338,
+          361,
+          237,
+          386,
+          345,
+          354
+        ]
+      }
+    },
+    {
+      "family": "gaussian",
+      "plot_label": "Gaussian",
+      "table_label": "Gaussian + RMS",
+      "n": 12,
+      "records": [
+        {
+          "name": "gaussian_r0",
+          "repeat": 0,
+          "k": 496,
+          "self_votes": 496
+        },
+        {
+          "name": "gaussian_r1",
+          "repeat": 1,
+          "k": 495,
+          "self_votes": 495
+        },
+        {
+          "name": "gaussian_r2",
+          "repeat": 2,
+          "k": 494,
+          "self_votes": 494
+        },
+        {
+          "name": "gaussian_r3",
+          "repeat": 3,
+          "k": 489,
+          "self_votes": 487
+        },
+        {
+          "name": "gaussian_r4",
+          "repeat": 4,
+          "k": 477,
+          "self_votes": 473
+        },
+        {
+          "name": "gaussian_r5",
+          "repeat": 5,
+          "k": 487,
+          "self_votes": 486
+        },
+        {
+          "name": "gaussian_r6",
+          "repeat": 6,
+          "k": 481,
+          "self_votes": 481
+        },
+        {
+          "name": "gaussian_r7",
+          "repeat": 7,
+          "k": 496,
+          "self_votes": 496
+        },
+        {
+          "name": "gaussian_r8",
+          "repeat": 8,
+          "k": 491,
+          "self_votes": 491
+        },
+        {
+          "name": "gaussian_r9",
+          "repeat": 9,
+          "k": 495,
+          "self_votes": 494
+        },
+        {
+          "name": "gaussian_r10",
+          "repeat": 10,
+          "k": 491,
+          "self_votes": 491
+        },
+        {
+          "name": "gaussian_r11",
+          "repeat": 11,
+          "k": 494,
+          "self_votes": 494
+        }
+      ],
+      "k": {
+        "mean": 490.5,
+        "std_sample": 6.127434581083224,
+        "min": 477,
+        "max": 496,
+        "values": [
+          496,
+          495,
+          494,
+          489,
+          477,
+          487,
+          481,
+          496,
+          491,
+          495,
+          491,
+          494
+        ]
+      },
+      "self_votes": {
+        "mean": 489.8333333333333,
+        "std_sample": 7.01729465267237,
+        "min": 473,
+        "max": 496,
+        "values": [
+          496,
+          495,
+          494,
+          487,
+          473,
+          486,
+          481,
+          496,
+          491,
+          494,
+          491,
+          494
+        ]
+      }
+    }
+  ]
+}

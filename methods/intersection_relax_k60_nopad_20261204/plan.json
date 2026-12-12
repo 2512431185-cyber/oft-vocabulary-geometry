@@ -1,0 +1,27 @@
+{
+  "experiment": "Relax100-table intersection to cap60; preserve terminal undersized single-table set without padding",
+  "suites": [
+    "spatial",
+    "object",
+    "goal",
+    "10"
+  ],
+  "tasks_per_suite": 10,
+  "state": 0,
+  "arm": "relax100_K60_nopad",
+  "target_k": 60,
+  "groups_manifest_sha256": "089a33001225380262c320a96be376f2cbd072a61af539d3094bc97213352683",
+  "inherited_sources": {
+    "evaluate.py": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+    "native_oft_core.py": "3d533f8e13a491a3e56be97e9d2dd4f38abf9829d7674de6ae8d49d77e26aabb",
+    "native_oft_entry.py": "312401c8462e104d44861e79c0b7cb9b5618130fb02ec51eca8b86141a47a94c"
+  },
+  "trim_seed": 202612046040,
+  "terminal_rule": "keep_under_budget",
+  "removal_order": "Fixed previous groups_manifest.removal_order, same for all frames/tasks; final B9",
+  "protocol": "Same40 tasks, state0, original100 disjoint300-token tables, fixed removal order and random trim seed as padded variant. Every current frame: relax nested intersection from100 to1 until first strictly>60, then randomly remove excess to60. Exact60 before final continues. At final single table, if count<=60 keep the whole natural set unchanged; never pad. Original task instruction, native OFT vision/text/P and32-layer official bidirectionalSDPA unchanged.",
+  "terminal_authorization": "User: 可以再跑一个不满60不补位的，看看平均保留数和成功率",
+  "episodes": 40,
+  "source_tables": "Same100 disjoint300-token tables as previous first-frame and deletion experiments; no redraw",
+  "paired_padded_plan_sha256": "a4719c63b767b4f6393c45078636ffe4dfb82dbbb3b601701de073d02d8781d5"
+}

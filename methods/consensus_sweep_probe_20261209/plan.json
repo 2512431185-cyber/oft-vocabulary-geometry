@@ -1,0 +1,50 @@
+{
+  "groups_manifest_sha256": "089a33001225380262c320a96be376f2cbd072a61af539d3094bc97213352683",
+  "inherited_sources": {
+    "evaluate.py": "133ed93d215e4e1ed4df42dc9a12fafc4f7848fb7da57a57ccc08b90fa4350ba",
+    "native_oft_core.py": "3d533f8e13a491a3e56be97e9d2dd4f38abf9829d7674de6ae8d49d77e26aabb",
+    "native_oft_entry.py": "312401c8462e104d44861e79c0b7cb9b5618130fb02ec51eca8b86141a47a94c"
+  },
+  "experiment": "Fixed nested strict intersection of original 100 disjoint 300-token tables",
+  "levels": [
+    100,
+    75,
+    50,
+    25,
+    10,
+    8,
+    5,
+    1
+  ],
+  "suites": [
+    "spatial",
+    "object",
+    "goal",
+    "10"
+  ],
+  "state": 0,
+  "tasks_per_suite": 10,
+  "episodes": 320,
+  "selection": "removal_order[-N:], strict intersection of per-row argmax positive-vote sets, current frame, no cap, no padding, K0 allowed",
+  "pruning_input": "OFT native projected visual features + native proprio P + each table native token embeddings",
+  "action_input": "Original task instruction and native proprio; official fork bidirectional SDPA in all 32 decoder layers",
+  "retention_metric": "Main curve: equal-weight mean of 40 episode mean retention counts; also report call-weighted mean",
+  "old_reference": "Original spatial task0 state0 frozen first frame, different from new trajectory means",
+  "minimum_gpu_free_mib": 22000,
+  "instruction_hard_vote_probe": {
+    "input": "Same current native OFT visual features and P + original task instruction T",
+    "K": "Number of actually selected consensus visual tokens on this same call",
+    "rule": "Count 512 row argmax winners, rank positive-vote candidates by descending vote count then ascending visual index; take min(K, number of positive candidates); never pad",
+    "metrics": [
+      "PRIMARY overlap_rate=overlap/actual_probe_count Kprime (user clarified)",
+      "auxiliary overlap/requested K",
+      "Jaccard",
+      "shortfall_calls"
+    ],
+    "zero_denominator": "null; report counts and exclude from arithmetic means",
+    "used_for_action": false,
+    "preflight": "Verify identical raw and processed action arrays with probe on/off for all 8 levels in every suite",
+    "primary_metric_authorization": "User definition: overlap divided by actual hard-vote count Kprime, including when fewer than requested K"
+  },
+  "supersedes": "libero40_consensus_sweep_20261209 partial run preserved; all 320 formal episodes rerun uniformly with probe"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "file": "three_task_functions.py",
+    "function": "votes_top",
+    "source": "C:\\Users\\25124\\Documents\\ChatGPT\\\u81ea\u8d39\u79d1\u7814\\workspaces\\oft_eval\\legacy_local\\libero40_20261130\\four_methods_three_tasks_10runs_20261211\\experiment.py",
+    "sha256": "dc64203f802772ef680ee033ac5e1bbe92386ad24ebeacfac2cd4bcd76aee9b9",
+    "line": 63,
+    "end_line": 66
+  },
+  {
+    "file": "three_task_functions.py",
+    "function": "strict_intersection",
+    "source": "C:\\Users\\25124\\Documents\\ChatGPT\\\u81ea\u8d39\u79d1\u7814\\workspaces\\oft_eval\\legacy_local\\libero40_20261130\\four_methods_three_tasks_10runs_20261211\\experiment.py",
+    "sha256": "dc64203f802772ef680ee033ac5e1bbe92386ad24ebeacfac2cd4bcd76aee9b9",
+    "line": 68,
+    "end_line": 71
+  },
+  {
+    "file": "consensus_functions.py",
+    "function": "validate_tables",
+    "source": "C:\\Users\\25124\\Documents\\ChatGPT\\\u81ea\u8d39\u79d1\u7814\\workspaces\\oft_eval\\legacy_local\\libero40_20261130\\consensus_sweep_probe_20261209\\exp_support.py",
+    "sha256": "75e3f30d577dba51132aff08c3e16da3b47d7fc6053b52abc7ff150383f4609a",
+    "line": 19,
+    "end_line": 24
+  },
+  {
+    "file": "consensus_functions.py",
+    "function": "selected_names",
+    "source": "C:\\Users\\25124\\Documents\\ChatGPT\\\u81ea\u8d39\u79d1\u7814\\workspaces\\oft_eval\\legacy_local\\libero40_20261130\\consensus_sweep_probe_20261209\\exp_support.py",
+    "sha256": "75e3f30d577dba51132aff08c3e16da3b47d7fc6053b52abc7ff150383f4609a",
+    "line": 25,
+    "end_line": 27
+  },
+  {
+    "file": "consensus_functions.py",
+    "function": "intersection",
+    "source": "C:\\Users\\25124\\Documents\\ChatGPT\\\u81ea\u8d39\u79d1\u7814\\workspaces\\oft_eval\\legacy_local\\libero40_20261130\\consensus_sweep_probe_20261209\\exp_support.py",
+    "sha256": "75e3f30d577dba51132aff08c3e16da3b47d7fc6053b52abc7ff150383f4609a",
+    "line": 28,
+    "end_line": 34
+  },
+  {
+    "file": "consensus_functions.py",
+    "function": "hard_vote_probe",
+    "source": "C:\\Users\\25124\\Documents\\ChatGPT\\\u81ea\u8d39\u79d1\u7814\\workspaces\\oft_eval\\legacy_local\\libero40_20261130\\consensus_sweep_probe_20261209\\exp_support.py",
+    "sha256": "75e3f30d577dba51132aff08c3e16da3b47d7fc6053b52abc7ff150383f4609a",
+    "line": 46,
+    "end_line": 60
+  },
+  {
+    "file": "positive_topk.py",
+    "function": "select",
+    "source": "C:\\Users\\25124\\Documents\\ChatGPT\\\u81ea\u8d39\u79d1\u7814\\workspaces\\oft_eval\\legacy_local\\libero40_20261130\\hardvote_100_500_k20_k35_cpu_20261210\\design.py",
+    "sha256": "ba4d593129e1cb4d4bbc91dd1254b7d4d2bb6460e2250254b71051f48af1987a",
+    "line": 11,
+    "end_line": 18
+  }
+]

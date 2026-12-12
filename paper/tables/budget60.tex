@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Supplementary comparisons near a 60-token budget (40 tasks, initial state 0). Relaxed intersection starts from a different vocabulary batch and relaxes until exceeding 60, then randomly trims; shortfalls are optionally filled. The dictionary batches and selection rules both vary across this comparison. $\bar K$ is the episode-equal mean retained tokens.}
+\label{tab:budget60}
+\begin{tabular}{lrr}
+\toprule
+Selection rule & S/40 & $\bar K$ \\
+\midrule
+Top45, 1000-token query & 30/40 & 44.96 \\
+Top60, 1000-token query & 35/40 & 59.87 \\
+Relaxed intersection + fill & 38/40 & 60.00 \\
+Relaxed intersection, no fill & 38/40 & 59.32 \\
+\bottomrule
+\end{tabular}
+\end{table}
