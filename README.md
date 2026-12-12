@@ -45,7 +45,7 @@ ARIS: https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep
 
 ## 访问与论文
 
-本项目仓库独立于旧SimpleVLA-RL作业。若当前为私有仓库，只有已授权账户可以访问；提交课程前需由仓库所有者向助教授权或公开。论文的个人信息仅放课程PDF，不在本仓库。
+本项目仓库独立于旧SimpleVLA-RL作业。本仓库当前公开，助教可通过项目链接直接访问。论文的个人信息仅放课程PDF，不在本仓库。
 
 ### 字体与原始导出工具
 
